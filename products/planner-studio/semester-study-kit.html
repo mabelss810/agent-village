@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Semester Study Kit</title><style>
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #2f3a4a;
+    --soft: #8a94a6;
+    --line: #d9dee7;
+    --sage: #a9c4b5;
+    --sage-light: #eef4f0;
+    --peach: #f2c6b4;
+    --peach-light: #fcf1ec;
+  }
+  body { margin: 0; }
+  .page {
+    width: 8.5in; height: 11in;
+    padding: 0.5in 0.55in;
+    font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    display: flex; flex-direction: column; gap: 0.18in;
+  }
+  header { display: flex; justify-content: space-between; align-items: flex-end; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 30pt; letter-spacing: 0.5px; }
+  h1 span { color: var(--sage); }
+  .week { font-size: 9pt; color: var(--soft); text-align: right; line-height: 2; }
+  .week b { display: inline-block; width: 1.6in; border-bottom: 1px solid var(--line); }
+  h2 {
+    font-size: 8pt; text-transform: uppercase; letter-spacing: 2px;
+    color: var(--soft); font-weight: 600; margin-bottom: 0.06in;
+  }
+  .top { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0.2in; }
+  .box { border: 1px solid var(--line); border-radius: 10px; padding: 0.12in 0.15in; }
+  .goal-line { border-bottom: 1px solid var(--line); height: 0.26in; display: flex; align-items: flex-end; gap: 0.08in; font-size: 9pt; color: var(--soft); }
+  .check { width: 10px; height: 10px; border: 1.3px solid var(--sage); border-radius: 3px; flex: none; margin-bottom: 4px; }
+  .deadlines { background: var(--peach-light); border-color: var(--peach); }
+  .dl-row { display: grid; grid-template-columns: 0.55in 1fr; border-bottom: 1px solid var(--peach); height: 0.26in; font-size: 7.5pt; color: var(--soft); align-items: end; padding-bottom: 2px; }
+  .days { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.14in; flex: 1; }
+  .day { border: 1px solid var(--line); border-radius: 10px; padding: 0.1in 0.14in; display: flex; flex-direction: column; }
+  .day-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.04in; }
+  .day-name { font-family: Georgia, serif; font-size: 13pt; }
+  .hours { font-size: 7pt; color: var(--soft); }
+  .hours i { display: inline-block; width: 9px; height: 9px; border: 1px solid var(--sage); border-radius: 50%; margin-left: 2px; vertical-align: -1px; }
+  .task { flex: 1; border-bottom: 1px solid var(--line); display: flex; align-items: flex-end; gap: 0.08in; min-height: 0.22in; }
+  .weekend { background: var(--sage-light); border-color: var(--sage); }
+  .bottom { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.14in; }
+  .bottom .box { height: 1.05in; }
+  .tracker { display: flex; gap: 6px; margin-top: 0.08in; }
+  .tracker div { flex: 1; text-align: center; font-size: 7pt; color: var(--soft); }
+  .tracker div::after { content: ""; display: block; margin: 4px auto 0; width: 16px; height: 16px; border: 1.3px solid var(--sage); border-radius: 50%; }
+  .rate { padding: 0 0.1in; }
+  .win { font-size: 7pt; color: var(--soft); margin-top: 8px; display: flex; gap: 4px; }
+  .win span { flex: 1; border-bottom: 1px solid var(--line); }
+  .mood { font-size: 15pt; letter-spacing: 6px; color: var(--soft); margin-top: 0.08in; text-align: center; }
+  footer { text-align: center; font-size: 7pt; color: var(--soft); letter-spacing: 1px; }
+
+  .page { page-break-after: always; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 8pt; }
+  th { text-align: left; font-size: 7pt; text-transform: uppercase; letter-spacing: 1.5px; color: var(--soft); font-weight: 600; padding: 0 6px 6px; border-bottom: 1.5px solid var(--sage); }
+  td { border-bottom: 1px solid var(--line); height: 0.34in; padding: 0 6px; }
+  td.c { width: 0.35in; text-align: center; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.16in; }
+  .months { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.14in; flex: 1; }
+  .line { border-bottom: 1px solid var(--line); height: 0.27in; }
+  .label { font-size: 7.5pt; color: var(--soft); }
+  .cover { justify-content: center; align-items: center; text-align: center; background: var(--sage-light); }
+  .cover h1 { font-size: 46pt; line-height: 1.1; }
+  .cover p { color: var(--soft); letter-spacing: 3px; text-transform: uppercase; font-size: 9pt; margin-top: 0.2in; }
+  .cover ul { list-style: none; margin-top: 0.5in; font-size: 11pt; line-height: 2; }
+  .cover .badge { margin-top: 0.6in; border: 1px solid var(--sage); border-radius: 30px; padding: 8px 22px; font-size: 8pt; letter-spacing: 2px; color: var(--soft); }
+  .phase { display: flex; flex-direction: column; }
+  .phase .check-row { display: flex; gap: 0.08in; align-items: flex-end; border-bottom: 1px solid var(--line); height: 0.27in; font-size: 8.5pt; }
+  .phase .check-row .check { margin-bottom: 5px; }
+</style></head>
+<body>
+<div class="page cover">
+  <h1>semester<br><span style="color:var(--sage)">study</span> kit</h1>
+  <p>plan it · track it · ace it</p>
+  <ul>
+    <li>01 &nbsp; Semester Overview</li>
+    <li>02 &nbsp; Weekly Study Plan</li>
+    <li>03 &nbsp; Assignment Tracker</li>
+    <li>04 &nbsp; Exam Prep Checklist</li>
+  </ul>
+  <div class="badge">PRINT AS MANY AS YOU NEED</div>
+</div>
+<div class="page">
+  <header><h1>semester <span>overview</span></h1>
+    <div class="week">semester <b></b><br>gpa goal <b style="width:0.6in"></b></div></header>
+  <section class="box">
+    <h2>My classes</h2>
+    <table><tr><th>class</th><th>professor</th><th>days / time</th><th>room</th><th>goal grade</th></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table>
+  </section>
+  <section class="months"><div class="box"><div class="day-head"><span class="day-name">Month</span><span class="hours">______________</span></div><div class="label">key dates</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div><div class="box"><div class="day-head"><span class="day-name">Month</span><span class="hours">______________</span></div><div class="label">key dates</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div><div class="box"><div class="day-head"><span class="day-name">Month</span><span class="hours">______________</span></div><div class="label">key dates</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div><div class="box"><div class="day-head"><span class="day-name">Month</span><span class="hours">______________</span></div><div class="label">key dates</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div></section>
+  <section class="box deadlines"><h2>Big deadlines this semester</h2>
+    <div class="grid2"><div><div class="dl-row"><span>date</span><span></span></div><div class="dl-row"><span></span><span></span></div><div class="dl-row"><span></span><span></span></div></div>
+    <div><div class="dl-row"><span>date</span><span></span></div><div class="dl-row"><span></span><span></span></div><div class="dl-row"><span></span><span></span></div></div></div>
+  </section>
+  <footer>small steps every day ✦</footer>
+</div><div class="page">
+  <header>
+    <h1>weekly <span>study</span> plan</h1>
+    <div class="week">week of <b></b><br>semester week # <b style="width:0.6in"></b></div>
+  </header>
+
+  <section class="top">
+    <div class="box">
+      <h2>This week's goals</h2>
+      <div class="goal-line"><span class="check"></span></div>
+      <div class="goal-line"><span class="check"></span></div>
+      <div class="goal-line"><span class="check"></span></div>
+    </div>
+    <div class="box deadlines">
+      <h2>Deadlines &amp; exams</h2>
+      <div class="dl-row"><span>date</span><span>class / assignment</span></div>
+      <div class="dl-row"><span></span><span></span></div>
+      <div class="dl-row"><span></span><span></span></div>
+    </div>
+  </section>
+
+  <section class="days">
+    <div class="day"><div class="day-head"><span class="day-name">Monday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day"><div class="day-head"><span class="day-name">Tuesday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day"><div class="day-head"><span class="day-name">Wednesday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day"><div class="day-head"><span class="day-name">Thursday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day"><div class="day-head"><span class="day-name">Friday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day weekend"><div class="day-head"><span class="day-name">Weekend</span><span class="hours">review &amp; rest</span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+  </section>
+
+  <section class="bottom">
+    <div class="box"><h2>Habit check</h2>
+      <div class="tracker"><div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div><div>S</div></div>
+      <div style="font-size:7pt;color:var(--soft);margin-top:6px">habit: ____________________</div>
+    </div>
+    <div class="box"><h2>Notes &amp; reminders</h2></div>
+    <div class="box"><h2>How did this week go?</h2>
+      <div class="tracker rate"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div></div>
+      <div class="win">one win: <span></span></div>
+    </div>
+  </section>
+
+  <footer>small steps every day ✦</footer>
+</div>
+<div class="page">
+  <header><h1>assignment <span>tracker</span></h1>
+    <div class="week">class <b></b><br>page <b style="width:0.6in"></b></div></header>
+  <section class="box" style="flex:1">
+    <table><tr><th class="c">✓</th><th>assignment</th><th>class</th><th>due</th><th>priority</th><th>grade</th></tr>
+    <tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr><tr><td class="c"><span class="check" style="display:inline-block"></span></td><td></td><td></td><td></td><td class="hours"><i></i><i></i><i></i></td><td></td></tr></table>
+  </section>
+  <footer>priority: fill 1 circle = low, 3 = urgent ✦</footer>
+</div>
+<div class="page">
+  <header><h1>exam <span>prep</span></h1>
+    <div class="week">class <b></b><br>exam date <b style="width:1in"></b></div></header>
+  <section class="top">
+    <div class="box phase"><h2>Topics to cover</h2><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div></div>
+    <div class="box deadlines"><h2>Exam details</h2>
+      <div class="dl-row"><span>time</span><span></span></div>
+      <div class="dl-row"><span>room</span><span></span></div>
+      <div class="dl-row"><span>format</span><span></span></div>
+      <div class="dl-row"><span>allowed</span><span></span></div>
+      <div class="dl-row"><span>% grade</span><span></span></div>
+    </div>
+  </section>
+  <section class="grid2" style="flex:1">
+    <div class="box phase"><h2>2 weeks before</h2><div class="check-row"><span class="check"></span>Gather notes &amp; slides</div><div class="check-row"><span class="check"></span>List every topic</div><div class="check-row"><span class="check"></span>Make flashcards</div><div class="check-row"><span class="check"></span>Ask about unclear topics</div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div></div>
+    <div class="box phase"><h2>1 week before</h2><div class="check-row"><span class="check"></span>Practice problems / past exams</div><div class="check-row"><span class="check"></span>Teach a topic out loud</div><div class="check-row"><span class="check"></span>Review weakest topics</div><div class="check-row"><span class="check"></span>Study group or office hours</div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div></div>
+    <div class="box phase"><h2>Night before</h2><div class="check-row"><span class="check"></span>Light review only</div><div class="check-row"><span class="check"></span>Pack ID, pens, calculator</div><div class="check-row"><span class="check"></span>Check time &amp; room</div><div class="check-row"><span class="check"></span>Sleep 7+ hours</div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div></div>
+    <div class="box phase"><h2>After the exam</h2><div class="check-row"><span class="check"></span>Note what was hard</div><div class="check-row"><span class="check"></span>What worked in my prep?</div><div class="check-row"><span class="check"></span>Check grade when posted</div><div class="check-row"><span class="check"></span>Celebrate ✦</div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div><div class="check-row"><span class="check"></span></div></div>
+  </section>
+  <footer>small steps every day ✦</footer>
+</div></body></html>

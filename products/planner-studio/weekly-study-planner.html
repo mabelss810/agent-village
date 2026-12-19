@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weekly Study Planner</title>
+<style>
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #2f3a4a;
+    --soft: #8a94a6;
+    --line: #d9dee7;
+    --sage: #a9c4b5;
+    --sage-light: #eef4f0;
+    --peach: #f2c6b4;
+    --peach-light: #fcf1ec;
+  }
+  body {
+    width: 8.5in; height: 11in;
+    padding: 0.5in 0.55in;
+    font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    display: flex; flex-direction: column; gap: 0.18in;
+  }
+  header { display: flex; justify-content: space-between; align-items: flex-end; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 30pt; letter-spacing: 0.5px; }
+  h1 span { color: var(--sage); }
+  .week { font-size: 9pt; color: var(--soft); text-align: right; line-height: 2; }
+  .week b { display: inline-block; width: 1.6in; border-bottom: 1px solid var(--line); }
+  h2 {
+    font-size: 8pt; text-transform: uppercase; letter-spacing: 2px;
+    color: var(--soft); font-weight: 600; margin-bottom: 0.06in;
+  }
+  .top { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0.2in; }
+  .box { border: 1px solid var(--line); border-radius: 10px; padding: 0.12in 0.15in; }
+  .goal-line { border-bottom: 1px solid var(--line); height: 0.26in; display: flex; align-items: flex-end; gap: 0.08in; font-size: 9pt; color: var(--soft); }
+  .check { width: 10px; height: 10px; border: 1.3px solid var(--sage); border-radius: 3px; flex: none; margin-bottom: 4px; }
+  .deadlines { background: var(--peach-light); border-color: var(--peach); }
+  .dl-row { display: grid; grid-template-columns: 0.55in 1fr; border-bottom: 1px solid var(--peach); height: 0.26in; font-size: 7.5pt; color: var(--soft); align-items: end; padding-bottom: 2px; }
+  .days { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.14in; flex: 1; }
+  .day { border: 1px solid var(--line); border-radius: 10px; padding: 0.1in 0.14in; display: flex; flex-direction: column; }
+  .day-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.04in; }
+  .day-name { font-family: Georgia, serif; font-size: 13pt; }
+  .hours { font-size: 7pt; color: var(--soft); }
+  .hours i { display: inline-block; width: 9px; height: 9px; border: 1px solid var(--sage); border-radius: 50%; margin-left: 2px; vertical-align: -1px; }
+  .task { flex: 1; border-bottom: 1px solid var(--line); display: flex; align-items: flex-end; gap: 0.08in; min-height: 0.22in; }
+  .weekend { background: var(--sage-light); border-color: var(--sage); }
+  .bottom { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.14in; }
+  .bottom .box { height: 1.05in; }
+  .tracker { display: flex; gap: 6px; margin-top: 0.08in; }
+  .tracker div { flex: 1; text-align: center; font-size: 7pt; color: var(--soft); }
+  .tracker div::after { content: ""; display: block; margin: 4px auto 0; width: 16px; height: 16px; border: 1.3px solid var(--sage); border-radius: 50%; }
+  .rate { padding: 0 0.1in; }
+  .win { font-size: 7pt; color: var(--soft); margin-top: 8px; display: flex; gap: 4px; }
+  .win span { flex: 1; border-bottom: 1px solid var(--line); }
+  .mood { font-size: 15pt; letter-spacing: 6px; color: var(--soft); margin-top: 0.08in; text-align: center; }
+  footer { text-align: center; font-size: 7pt; color: var(--soft); letter-spacing: 1px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>weekly <span>study</span> plan</h1>
+    <div class="week">week of <b></b><br>semester week # <b style="width:0.6in"></b></div>
+  </header>
+
+  <section class="top">
+    <div class="box">
+      <h2>This week's goals</h2>
+      <div class="goal-line"><span class="check"></span></div>
+      <div class="goal-line"><span class="check"></span></div>
+      <div class="goal-line"><span class="check"></span></div>
+    </div>
+    <div class="box deadlines">
+      <h2>Deadlines &amp; exams</h2>
+      <div class="dl-row"><span>date</span><span>class / assignment</span></div>
+      <div class="dl-row"><span></span><span></span></div>
+      <div class="dl-row"><span></span><span></span></div>
+    </div>
+  </section>
+
+  <section class="days">
+    <div class="day"><div class="day-head"><span class="day-name">Monday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day"><div class="day-head"><span class="day-name">Tuesday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day"><div class="day-head"><span class="day-name">Wednesday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day"><div class="day-head"><span class="day-name">Thursday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day"><div class="day-head"><span class="day-name">Friday</span><span class="hours">study hrs <i></i><i></i><i></i><i></i></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+    <div class="day weekend"><div class="day-head"><span class="day-name">Weekend</span><span class="hours">review &amp; rest</span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div><div class="task"><span class="check"></span></div></div>
+  </section>
+
+  <section class="bottom">
+    <div class="box"><h2>Habit check</h2>
+      <div class="tracker"><div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div><div>S</div></div>
+      <div style="font-size:7pt;color:var(--soft);margin-top:6px">habit: ____________________</div>
+    </div>
+    <div class="box"><h2>Notes &amp; reminders</h2></div>
+    <div class="box"><h2>How did this week go?</h2>
+      <div class="tracker rate"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div></div>
+      <div class="win">one win: <span></span></div>
+    </div>
+  </section>
+
+  <footer>small steps every day ✦</footer>
+</body>
+</html>
