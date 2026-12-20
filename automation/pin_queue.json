@@ -37,5 +37,44 @@
     "description": "Weekly goals, deadlines, daily tasks, study-hour bubbles and a habit tracker on one printable page. Instant PDF download. #timemanagement #studyhabits #weeklyplanner",
     "board": "Study Planners",
     "status": "rendered"
+  },
+  {
+    "id": "2026-12-20-d",
+    "page": 4,
+    "theme": "sage",
+    "kicker": "procrastination",
+    "title": "Stop the deadline <em>panic</em>",
+    "sub": "Track every assignment in one place",
+    "tag": "assignment tracker",
+    "pin_title": "Assignment Tracker Printable to Beat Procrastination",
+    "description": "Log every assignment and due date on one printable page so nothing sneaks up on you. Instant PDF download. #procrastination #assignmenttracker #studyplanner",
+    "board": "College Organization",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-20-e",
+    "page": 2,
+    "theme": "peach",
+    "kicker": "GPA goals",
+    "title": "Set your goal <em>grades</em>",
+    "sub": "Classes, goals & key dates in one page",
+    "tag": "semester overview",
+    "pin_title": "Semester Overview Page for Setting GPA Goals",
+    "description": "Write down your classes, goal grades and key dates for the semester on one printable page. Instant PDF download. #gpagoals #semesterplanner #studytips",
+    "board": "Study Planners",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-20-f",
+    "page": 3,
+    "theme": "navy",
+    "kicker": "iPad planning",
+    "title": "Plan it on your <em>iPad</em>",
+    "sub": "Weekly planner for GoodNotes",
+    "tag": "weekly plan",
+    "pin_title": "Weekly Study Planner for iPad and GoodNotes",
+    "description": "A weekly study planner page you can print or use in GoodNotes on your iPad. Instant PDF download. #goodnotes #ipadplanner #studyplanner",
+    "board": "Study Planners",
+    "status": "rendered"
   }
 ]
