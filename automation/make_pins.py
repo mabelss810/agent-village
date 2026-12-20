@@ -17,7 +17,19 @@ root = Path(__file__).resolve().parent.parent
 queue_file = root / "automation" / "pin_queue.json"
 pages = root / "products" / "planner-studio" / "pins" / "pages"
 out = root / "products" / "planner-studio" / "pins" / "auto"
-chrome = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+import os, shutil, glob
+
+def find_chrome():
+    """Mac Chrome, a chrome/chromium on PATH, or Playwright's downloaded Chromium (cloud)."""
+    candidates = [os.environ.get("CHROME", ""), "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]
+    candidates += [shutil.which(n) or "" for n in ("google-chrome", "chromium", "chromium-browser", "chrome")]
+    candidates += sorted(glob.glob(os.path.expanduser("~/.cache/ms-playwright/chromium-*/chrome-linux*/chrome")))
+    for c in candidates:
+        if c and os.path.exists(c):
+            return c
+    raise SystemExit("No Chrome found. In the cloud run: pip install playwright && python3 -m playwright install --with-deps chromium")
+
+chrome = find_chrome()
 
 THEMES = {
     "sage":     ("#eef4f0", "#7fa892", "#2f3a4a", "#f2c6b4"),
@@ -48,7 +60,7 @@ h1 em {{ font-style:normal; color:{accent}; }}
 <div class="banner"><b>Semester Study Kit · $4.99</b><span>printable pdf · instant download</span></div></body></html>"""
     tmp = out / f"{p['id']}.html"
     tmp.write_text(html)
-    subprocess.run([chrome, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
+    subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
                     "--window-size=1000,1500", f"--screenshot={out / (p['id'] + '.png')}", f"file://{tmp}"],
                    capture_output=True)
     tmp.unlink()
