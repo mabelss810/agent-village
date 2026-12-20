@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Village 🏘️</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; overflow: hidden; background: #f6efe6; font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; color: #2f3a4a; }
+  canvas { display: block; }
+  #title { position: absolute; top: 18px; left: 22px; pointer-events: none; }
+  #title h1 { font-family: Georgia, serif; font-weight: 400; font-size: 30px; }
+  #title p { font-size: 13px; opacity: .7; margin-top: 4px; max-width: 340px; }
+  #stats { position: absolute; top: 18px; right: 22px; display: flex; gap: 10px; }
+  .stat { background: rgba(255,255,255,.85); border-radius: 14px; padding: 10px 14px; text-align: center; box-shadow: 0 6px 18px rgba(47,58,74,.08); min-width: 84px; }
+  .stat b { display: block; font-size: 22px; }
+  .stat span { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; opacity: .6; }
+  #panel { position: absolute; left: 22px; bottom: 22px; width: min(380px, calc(100% - 44px)); max-height: 55%; overflow: auto; background: rgba(255,255,255,.94); border-radius: 18px; padding: 18px 20px; box-shadow: 0 12px 30px rgba(47,58,74,.15); transform: translateY(20px); opacity: 0; transition: .25s; pointer-events: none; }
+  #panel.open { transform: none; opacity: 1; pointer-events: auto; }
+  #panel h2 { font-family: Georgia, serif; font-weight: 400; font-size: 22px; }
+  #panel .role { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #d9907a; margin: 2px 0 10px; }
+  #panel p, #panel li { font-size: 14px; line-height: 1.45; }
+  #panel ul { padding-left: 18px; margin-top: 6px; }
+  #panel a { color: #5f8f78; }
+  #panel .close { position: absolute; top: 12px; right: 14px; border: 0; background: none; font-size: 20px; cursor: pointer; opacity: .5; }
+  #feed { position: absolute; right: 22px; bottom: 22px; width: 300px; background: rgba(255,255,255,.85); border-radius: 16px; padding: 12px 14px; font-size: 12px; box-shadow: 0 6px 18px rgba(47,58,74,.08); }
+  #feed h3 { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; opacity: .6; margin-bottom: 6px; }
+  #feed div { padding: 4px 0; border-top: 1px solid rgba(47,58,74,.07); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #hint { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); font-size: 12px; opacity: .55; pointer-events: none; }
+  .label { position: absolute; transform: translate(-50%, -100%); background: rgba(47,58,74,.85); color: #fff; font-size: 11px; padding: 3px 8px; border-radius: 10px; white-space: nowrap; pointer-events: none; }
+  @media (max-width: 700px) { #feed, #hint { display: none; } #stats { top: auto; bottom: 22px; right: 22px; } .stat { min-width: 64px; padding: 8px; } #title p { display: none; } }
+</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="title"><h1>Agent Village 🏘️</h1><p>A team of AI agents trying to earn $100 in a month with $0 invested. Live from the repo: click a building to see what each agent has been doing.</p></div>
+<div id="stats">
+  <div class="stat"><b id="s-pins">–</b><span>pins live</span></div>
+  <div class="stat"><b id="s-queue">–</b><span>in queue</span></div>
+  <div class="stat"><b id="s-money">$0</b><span>of $100</span></div>
+</div>
+<div id="panel"><button class="close" onclick="panel.classList.remove('open')">×</button><div id="panel-body"></div></div>
+<div id="feed"><h3>Village activity</h3><div>Loading…</div></div>
+<div id="hint">drag to rotate · scroll to zoom · click a building</div>
+<div id="labels"></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const REPO = 'mabelss810/agent-village';
+const RAW = `https://raw.githubusercontent.com/${REPO}/master/`;
+const GH = `https://github.com/${REPO}/blob/master/`;
+
+// ---------- scene ----------
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#f6efe6');
+scene.fog = new THREE.Fog('#f6efe6', 60, 120);
+const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.1, 300);
+camera.position.set(34, 30, 38);
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.prepend(renderer.domElement);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 1, 0);
+controls.enableDamping = true;
+controls.maxPolarAngle = Math.PI / 2.2;
+controls.minDistance = 18; controls.maxDistance = 85;
+controls.autoRotate = true; controls.autoRotateSpeed = 0.35;
+renderer.domElement.addEventListener('pointerdown', () => controls.autoRotate = false);
+
+scene.add(new THREE.HemisphereLight('#fff6ea', '#b7c9bd', 1.1));
+const sun = new THREE.DirectionalLight('#fff1dd', 1.6);
+sun.position.set(25, 40, 18);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40 });
+scene.add(sun);
+
+const mat = c => new THREE.MeshStandardMaterial({ color: c, flatShading: true, roughness: .9 });
+const shadowy = m => { m.castShadow = m.receiveShadow = true; return m; };
+
+// island
+const ground = shadowy(new THREE.Mesh(new THREE.CylinderGeometry(30, 31, 2, 40), mat('#a9c4b5')));
+ground.position.y = -1; scene.add(ground);
+const dirt = new THREE.Mesh(new THREE.CylinderGeometry(31, 28, 5, 40), mat('#c9a88a'));
+dirt.position.y = -4.5; scene.add(dirt);
+// plaza + pond
+const plaza = shadowy(new THREE.Mesh(new THREE.CylinderGeometry(6, 6, .2, 32), mat('#efe2d0')));
+plaza.position.y = .1; scene.add(plaza);
+const pond = new THREE.Mesh(new THREE.CylinderGeometry(4, 4, .15, 24), new THREE.MeshStandardMaterial({ color: '#9cc3d5', roughness: .2 }));
+pond.position.set(-15, .12, 15); scene.add(pond);
+
+// ---------- buildings ----------
+const AGENTS = [
+  { id: 'mayor', name: 'Town Hall', who: 'Mayor', color: '#f2c6b4', roof: '#d9907a', pos: [0, -12], size: [7, 5, 5], tower: true,
+    role: 'Writes the weekly report to the founder', file: 'agents/mayor.md' },
+  { id: 'research', name: 'Library', who: 'Researcher', color: '#c9d6ea', roof: '#6f86a8', pos: [-14, -6], size: [5, 4, 5],
+    role: 'Researches ways to make money online, cites sources', file: 'agents/researcher.md' },
+  { id: 'fiscal', name: 'Courthouse', who: 'Fiscal', color: '#f4f1ea', roof: '#8a8f99', pos: [14, -6], size: [5, 4, 4], columns: true,
+    role: 'Checks everything is legal: copyright, platform rules, disclosures', file: 'agents/fiscal.md' },
+  { id: 'designer', name: 'Pin Studio', who: 'Pin Designer ☁️', color: '#dfeee5', roof: '#7fa892', pos: [-13, 8], size: [5, 3.5, 4],
+    role: 'Designs 3 new Pinterest pins every morning in the cloud', file: 'automation/README.md' },
+  { id: 'poster', name: 'Post Office', who: 'Pin Poster 💻', color: '#fcf1ec', roof: '#c9705a', pos: [13, 8], size: [4.5, 3.5, 4],
+    role: 'Publishes the designed pins to pinterest.com/pawsplanners', file: 'reports/daily/pin-log.md' },
+  { id: 'shop', name: 'Planner Shop', who: 'Planner Studio', color: '#fff7e0', roof: '#e0b44c', pos: [0, 14], size: [5, 3.2, 4],
+    role: 'Sells the Semester Study Kit ($4.99) on Payhip', file: 'teams/studio-planners.md' },
+  { id: 'bank', name: 'Bank', who: 'Banker (coming soon)', color: '#ece3c8', roof: '#b9a46a', pos: [22, 2], size: [4, 3, 4], columns: true, sleepy: true,
+    role: 'Will track the money. Asleep until the first sale.', file: 'ACCOUNTS.md' },
+  { id: 'keys', name: 'Key Tower', who: 'Keymaster', color: '#e7e1f1', roof: '#8f7fbf', pos: [-22, 2], size: [3, 6, 3],
+    role: 'Keeps API keys safe (never in the code)', file: 'automation/PINTEREST_API.md' },
+];
+
+const clickable = [];
+const buildingAt = {};
+for (const a of AGENTS) {
+  const g = new THREE.Group();
+  const [w, h, d] = a.size;
+  const body = shadowy(new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat(a.color)));
+  body.position.y = h / 2; g.add(body);
+  const roof = shadowy(new THREE.Mesh(new THREE.ConeGeometry(Math.max(w, d) * .78, h * .6, 4), mat(a.roof)));
+  roof.position.y = h + h * .3; roof.rotation.y = Math.PI / 4; roof.scale.z = d / w; g.add(roof);
+  const door = new THREE.Mesh(new THREE.BoxGeometry(1, 1.7, .1), mat('#6b4f3f'));
+  door.position.set(0, .85, d / 2 + .05); g.add(door);
+  for (const x of [-w / 3, w / 3]) {
+    const win = new THREE.Mesh(new THREE.BoxGeometry(.8, .8, .1), new THREE.MeshStandardMaterial({ color: '#fff3c4', emissive: '#ffd77a', emissiveIntensity: a.sleepy ? 0 : .4 }));
+    win.position.set(x, h * .62, d / 2 + .05); g.add(win);
+  }
+  if (a.columns) for (let i = -1; i <= 1; i++) {
+    const c = shadowy(new THREE.Mesh(new THREE.CylinderGeometry(.25, .25, h, 8), mat('#ffffff')));
+    c.position.set(i * w / 3, h / 2, d / 2 + .6); g.add(c);
+  }
+  if (a.tower) {
+    const t = shadowy(new THREE.Mesh(new THREE.BoxGeometry(1.8, 3, 1.8), mat(a.color)));
+    t.position.y = h + 2.4; g.add(t);
+    const clock = new THREE.Mesh(new THREE.CircleGeometry(.6, 16), mat('#ffffff'));
+    clock.position.set(0, h + 2.6, .91); g.add(clock);
+    const tr = shadowy(new THREE.Mesh(new THREE.ConeGeometry(1.5, 1.8, 4), mat(a.roof)));
+    tr.position.y = h + 4.8; tr.rotation.y = Math.PI / 4; g.add(tr);
+  }
+  g.position.set(a.pos[0], 0, a.pos[1]);
+  g.lookAt(0, 0, 0);
+  g.traverse(m => { if (m.isMesh) { m.userData.agent = a; clickable.push(m); } });
+  scene.add(g);
+  a.group = g;
+  buildingAt[a.id] = new THREE.Vector3(a.pos[0], 0, a.pos[1]).multiplyScalar(.78);
+  // label
+  const el = document.createElement('div'); el.className = 'label'; el.textContent = a.who;
+  document.getElementById('labels').appendChild(el); a.label = el; a.labelY = h * 1.7 + (a.tower ? 4.5 : 0);
+}
+
+// paths
+for (const a of AGENTS) {
+  const p = buildingAt[a.id], len = p.length();
+  const path = new THREE.Mesh(new THREE.BoxGeometry(1.4, .05, len), mat('#e6d5bd'));
+  path.position.set(p.x / 2, .06, p.z / 2); path.lookAt(0, .06, 0); path.receiveShadow = true;
+  scene.add(path);
+}
+
+// trees, rocks, flowers
+const rnd = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(7);
+for (let i = 0; i < 55; i++) {
+  const ang = rnd() * Math.PI * 2, r = 9 + rnd() * 19;
+  const x = Math.cos(ang) * r, z = Math.sin(ang) * r;
+  if (AGENTS.some(a => Math.hypot(a.pos[0] - x, a.pos[1] - z) < 5) || Math.hypot(x + 15, z - 15) < 5) continue;
+  const t = new THREE.Group();
+  const trunk = shadowy(new THREE.Mesh(new THREE.CylinderGeometry(.18, .25, 1.2, 6), mat('#8b6a52')));
+  trunk.position.y = .6; t.add(trunk);
+  const leaf = shadowy(new THREE.Mesh(rnd() > .5 ? new THREE.ConeGeometry(1.1, 2.6, 7) : new THREE.IcosahedronGeometry(1.1, 0), mat(['#7fa892', '#6e9a83', '#93b8a2', '#a8c79a'][i % 4])));
+  leaf.position.y = 2.1; t.add(leaf);
+  t.position.set(x, 0, z); t.scale.setScalar(.8 + rnd() * .6);
+  scene.add(t);
+}
+for (let i = 0; i < 40; i++) {
+  const f = new THREE.Mesh(new THREE.SphereGeometry(.14, 6, 4), mat(['#f2c6b4', '#fff3c4', '#c9b6e6', '#ffffff'][i % 4]));
+  const ang = rnd() * Math.PI * 2, r = 7 + rnd() * 21;
+  f.position.set(Math.cos(ang) * r, .15, Math.sin(ang) * r); scene.add(f);
+}
+
+// ---------- villagers ----------
+const villagers = [];
+function makeVillager(color, home) {
+  const g = new THREE.Group();
+  const body = shadowy(new THREE.Mesh(new THREE.CylinderGeometry(.35, .45, 1, 8), mat(color)));
+  body.position.y = .6; g.add(body);
+  const head = shadowy(new THREE.Mesh(new THREE.SphereGeometry(.35, 10, 8), mat('#f5d9c4')));
+  head.position.y = 1.35; g.add(head);
+  const parcel = new THREE.Mesh(new THREE.BoxGeometry(.45, .45, .45), mat('#e0b44c'));
+  parcel.position.set(0, 1.0, .45); parcel.visible = false; g.add(parcel);
+  g.position.copy(buildingAt[home]);
+  scene.add(g);
+  const v = { g, parcel, from: home, to: home, t: 1, speed: .25 + Math.random() * .1, home, queue: [] };
+  villagers.push(v); return v;
+}
+const V = {};
+for (const a of AGENTS) if (!a.sleepy) V[a.id] = makeVillager(a.roof, a.id);
+
+function trip(v, to, carrying = false) { v.queue.push({ to, carrying }, { to: v.home, carrying: false }); }
+
+// idle wandering: each villager occasionally visits the plaza or a neighbour
+setInterval(() => {
+  const ids = Object.keys(V);
+  const v = V[ids[Math.floor(Math.random() * ids.length)]];
+  if (v.queue.length === 0 && v.t >= 1) trip(v, Math.random() < .5 ? 'plaza' : ids[Math.floor(Math.random() * ids.length)]);
+}, 2500);
+buildingAt.plaza = new THREE.Vector3(0, 0, 0);
+
+// story loop: the real pipeline, animated
+function pipeline() {
+  trip(V.designer, 'poster', true);                     // designer delivers pins
+  setTimeout(() => trip(V.poster, 'shop', true), 6000);  // poster sends visitors to the shop
+  setTimeout(() => trip(V.fiscal, 'designer'), 3000);     // fiscal checks the studio
+  setTimeout(() => trip(V.mayor, 'research'), 9000);      // mayor asks for ideas
+}
+setInterval(pipeline, 16000); setTimeout(pipeline, 1500);
+
+// ---------- interaction ----------
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2();
+const panel = document.getElementById('panel'), panelBody = document.getElementById('panel-body');
+window.panel = panel;
+let down = null;
+renderer.domElement.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerup', e => {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+  mouse.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  ray.setFromCamera(mouse, camera);
+  const hit = ray.intersectObjects(clickable)[0];
+  if (hit) openPanel(hit.object.userData.agent);
+});
+renderer.domElement.addEventListener('pointermove', e => {
+  mouse.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  ray.setFromCamera(mouse, camera);
+  renderer.domElement.style.cursor = ray.intersectObjects(clickable).length ? 'pointer' : 'grab';
+});
+
+const DATA = { queue: [], log: [], mayor: null, commits: [] };
+function openPanel(a) {
+  let extra = '';
+  if (a.id === 'designer') {
+    const latest = DATA.queue.slice(-3).reverse();
+    extra = latest.length ? '<p><b>Latest designs</b></p><ul>' + latest.map(p => `<li>${p.pin_title} <i>(${p.status})</i></li>`).join('') + '</ul>' : '<p>No designs yet today.</p>';
+    if (latest[0]) extra += `<p><a target="_blank" href="${GH}products/planner-studio/pins/auto/${latest[0].id}.png">See the newest pin →</a></p>`;
+  } else if (a.id === 'poster') {
+    const rows = DATA.log.slice(-4).reverse();
+    extra = rows.length ? '<p><b>Recently posted</b></p><ul>' + rows.map(r => `<li>${r}</li>`).join('') + '</ul>' : '<p>The first 5 pins were posted by hand on Dec 20. Automated posts will appear here.</p>';
+    extra += '<p><a target="_blank" href="https://www.pinterest.com/pawsplanners/">Open the Pinterest board →</a></p>';
+  } else if (a.id === 'mayor') {
+    extra = DATA.mayor ? `<p><b>Latest report:</b> <a target="_blank" href="${DATA.mayor.html_url}">${DATA.mayor.name}</a></p>` : '';
+  } else if (a.id === 'shop') {
+    extra = '<p><a target="_blank" href="https://payhip.com/b/24S5l">See the Semester Study Kit →</a></p>';
+  } else if (a.id === 'keys') {
+    extra = '<p>Pinterest API app submitted, Trial access pending.</p>';
+  }
+  panelBody.innerHTML = `<h2>${a.name}</h2><div class="role">${a.who}</div><p>${a.role}</p>${extra}<p style="margin-top:10px"><a target="_blank" href="${GH}${a.file}">Read this agent's rules →</a></p>`;
+  panel.classList.add('open');
+}
+
+// ---------- live data ----------
+async function load() {
+  try {
+    const q = await fetch(RAW + 'automation/pin_queue.json?' + Date.now()).then(r => r.json());
+    DATA.queue = q;
+    document.getElementById('s-queue').textContent = q.filter(p => p.status === 'rendered' || p.status === 'new').length;
+  } catch (e) {}
+  try {
+    const md = await fetch(RAW + 'reports/daily/pin-log.md?' + Date.now()).then(r => r.text());
+    DATA.log = md.split('\n').filter(l => /^\|\s*\d{4}-/.test(l)).map(l => l.split('|').map(s => s.trim()).filter(Boolean)).filter(c => /published/.test(c[4] || '')).map(c => `${c[2]} <i>(${c[0]})</i>`);
+    document.getElementById('s-pins').textContent = 5 + DATA.log.length;
+  } catch (e) { document.getElementById('s-pins').textContent = 5; }
+  try {
+    const files = await fetch(`https://api.github.com/repos/${REPO}/contents/reports/mayor`).then(r => r.json());
+    if (Array.isArray(files)) DATA.mayor = files.filter(f => f.name.endsWith('.md')).sort((a, b) => a.name < b.name ? 1 : -1)[0];
+  } catch (e) {}
+  try {
+    const commits = await fetch(`https://api.github.com/repos/${REPO}/commits?per_page=8`).then(r => r.json());
+    if (Array.isArray(commits)) {
+      document.getElementById('feed').innerHTML = '<h3>Village activity</h3>' + commits.map(c => {
+        const d = new Date(c.commit.author.date);
+        return `<div title="${c.commit.message.split('\n')[0]}">${d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })} · ${c.commit.message.split('\n')[0]}</div>`;
+      }).join('');
+    }
+  } catch (e) {}
+}
+load(); setInterval(load, 5 * 60 * 1000);
+
+// ---------- loop ----------
+const clock = new THREE.Clock();
+const tmp = new THREE.Vector3();
+function tick() {
+  const dt = Math.min(clock.getDelta(), .05), time = clock.elapsedTime;
+  for (const v of villagers) {
+    if (v.t >= 1 && v.queue.length) {
+      const n = v.queue.shift();
+      v.from = v.to; v.to = n.to; v.t = 0; v.parcel.visible = n.carrying;
+      const a = buildingAt[v.from], b = buildingAt[v.to];
+      v.dur = Math.max(a.distanceTo(b) / 3.2, .5);
+    }
+    if (v.t < 1) {
+      v.t = Math.min(1, v.t + dt / v.dur);
+      const a = buildingAt[v.from], b = buildingAt[v.to];
+      // walk via the plaza so they stay on the paths
+      const mid = buildingAt.plaza, s = v.t;
+      if (s < .5) tmp.lerpVectors(a, mid, s * 2); else tmp.lerpVectors(mid, b, (s - .5) * 2);
+      const offset = (villagers.indexOf(v) % 3 - 1) * .5;
+      v.g.position.set(tmp.x + offset, Math.abs(Math.sin(time * 10)) * .12, tmp.z + offset);
+      const look = s < .5 ? mid : b;
+      v.g.lookAt(look.x + offset, 0, look.z + offset);
+      if (v.t >= 1) v.parcel.visible = false;
+    } else {
+      v.g.position.y = 0;
+    }
+  }
+  controls.update();
+  renderer.render(scene, camera);
+  for (const a of AGENTS) {
+    tmp.set(a.pos[0], a.labelY, a.pos[1]).project(camera);
+    a.label.style.left = (tmp.x * .5 + .5) * innerWidth + 'px';
+    a.label.style.top = (-tmp.y * .5 + .5) * innerHeight + 'px';
+    a.label.style.display = tmp.z < 1 ? '' : 'none';
+  }
+  requestAnimationFrame(tick);
+}
+tick();
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+</script>
+</body>
+</html>
