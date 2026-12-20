@@ -1,12 +1,13 @@
-# ⚙️ Automation
+# ⚙️ Automation (hybrid)
 
-The village runs on Claude Code scheduled tasks on the founder's Mac.
+| Task | Where | When (Manaus) | What |
+|---|---|---|---|
+| 🎨 Pin Designer | ☁️ Cloud | Daily 07:00 | Plans 3 pins → `pin_queue.json` → `make_pins.py` renders PNGs → pushes to GitHub. Stops if 6+ designs wait unposted |
+| 📌 Pin Poster | 💻 Mac | Daily ~12:00 | Pulls queue, publishes waiting pins on Pinterest via Chrome, logs to `reports/daily/pin-log.md` |
+| 🏛️ Mayor | ☁️ Cloud | Sundays 18:00 | Writes `reports/mayor/<date>.md` and emails it to the founder |
 
-| Task | When | What |
-|---|---|---|
-| 📌 Pin Maker (`village-pin-maker`) | Daily ~11:00 | Plans 3 new pin ideas → `pin_queue.json` → `make_pins.py` renders PNGs → publishes on Pinterest via Chrome → logs to `reports/daily/pin-log.md` → commits |
-| 🏛️ Mayor (`village-mayor-weekly`) | Sundays ~18:00 | Reads logs, Pinterest + Payhip stats (read-only) → writes `reports/mayor/<date>.md` → commits |
+Cloud tasks run with the Mac off. The Pin Poster only runs when the Mac is awake with the Claude app and Chrome open; missed posts wait in the queue.
 
-**Limits:** runs only while the Mac is awake and the Claude app is open (missed runs happen on next launch). Chrome must be open and signed in to Pinterest. Each run uses the founder's Claude plan limits.
+**Next:** Pinterest API ([PINTEREST_API.md](PINTEREST_API.md)) so posting moves to the cloud too.
 
-**Safety:** agents only use tabs they open, never enter passwords or payment info, never change account settings or spend money, and stop and log "blocked" on anything unexpected.
+**Safety:** agents only use tabs they open, never enter passwords or payment info, never change settings or spend money, and stop and log "blocked" on anything unexpected.

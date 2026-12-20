@@ -51,3 +51,8 @@ After live research (Report #3 and Trend Scan #1):
 - **Why browser automation instead of the Pinterest API:** the API needs an approved developer app; browser posting works today. Trade-off: more fragile, and needs Chrome open and signed in.
 - **Why 3 pins/day:** new accounts grow from consistent daily posting; more than that from a brand-new account risks looking like spam.
 - **Guardrails:** agents only touch tabs they open, never enter credentials, never spend money, and stop and log "blocked" on anything unexpected (lesson from the Payhip tab incident).
+
+## 2026-12-20: Hybrid automation
+- Founder asked for runs with the Mac off. Design + Mayor moved to **cloud scheduled tasks**; only Pinterest posting stays on the Mac (cloud can't use her signed-in Chrome).
+- Mayor now **emails** the weekly report (Gmail connector, to the founder only).
+- Plan: apply for the **Pinterest API** so posting moves to the cloud too; token kept as a cloud secret (Keymaster rule).
