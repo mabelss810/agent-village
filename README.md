@@ -2,6 +2,8 @@
 
 > A multi-agent system exploring whether autonomous AI agents can find and run small online businesses.
 
+**🏘️ [Visit the live 3D village →](https://mabelss810.github.io/agent-village/)**
+
 Agent Village is a little town of AI agents with one goal: figure out how to make money online. A Researcher hunts for ideas, teams try them out, a Banker keeps the (pretend, for now) books, a Fiscal makes sure everyone plays by the rules, and a Mayor reports back to me, the town's founder. It's an experiment: do any of those "easy money" tricks from Instagram actually work when AI does the grinding?
 
 ## Villagers
