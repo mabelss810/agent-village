@@ -44,3 +44,10 @@ After live research (Report #3 and Trend Scan #1):
 - Code-drawn coloring art wasn't good enough (founder feedback: weird cat shapes, stiff poses), and free AI image tools have unclear or contradictory commercial-use terms (Firefly and Leonardo are the likely candidates, not yet verified).
 - **Decision:** pause coloring books and Amazon KDP. Cozy Cat Studio continues with its other lines (wallpapers, cat planners, pet-care trackers, digital stickers, cards).
 - **Lesson:** agents are strong at structured design (planners), weak at character illustration done by hand-coded vectors.
+
+## 2026-12-20: First automation
+
+- **Daily Pin Maker** (3 pins/day) and **weekly Mayor report** run as Claude Code scheduled tasks on the founder's Mac. See [automation/README.md](automation/README.md).
+- **Why browser automation instead of the Pinterest API:** the API needs an approved developer app; browser posting works today. Trade-off: more fragile, and needs Chrome open and signed in.
+- **Why 3 pins/day:** new accounts grow from consistent daily posting; more than that from a brand-new account risks looking like spam.
+- **Guardrails:** agents only touch tabs they open, never enter credentials, never spend money, and stop and log "blocked" on anything unexpected (lesson from the Payhip tab incident).
