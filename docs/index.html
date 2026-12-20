@@ -295,20 +295,20 @@ function tick() {
     if (v.t >= 1 && v.queue.length) {
       const n = v.queue.shift();
       v.from = v.to; v.to = n.to; v.t = 0; v.parcel.visible = n.carrying;
-      const a = buildingAt[v.from], b = buildingAt[v.to];
-      v.dur = Math.max(a.distanceTo(b) / 3.2, .5);
+      // waypoints: building -> plaza -> building, skipping zero-length legs
+      const pts = [buildingAt[v.from], buildingAt.plaza, buildingAt[v.to]].filter((p, i, arr) => i === 0 || p.distanceTo(arr[i - 1]) > .01);
+      v.pts = pts; v.leg = 0; v.legT = 0;
+      if (pts.length < 2) { v.t = 1; v.parcel.visible = false; }
     }
     if (v.t < 1) {
-      v.t = Math.min(1, v.t + dt / v.dur);
-      const a = buildingAt[v.from], b = buildingAt[v.to];
-      // walk via the plaza so they stay on the paths
-      const mid = buildingAt.plaza, s = v.t;
-      if (s < .5) tmp.lerpVectors(a, mid, s * 2); else tmp.lerpVectors(mid, b, (s - .5) * 2);
+      const a = v.pts[v.leg], b = v.pts[v.leg + 1];
+      v.legT += dt * 3.2 / a.distanceTo(b);
+      if (v.legT >= 1) { if (v.leg + 1 >= v.pts.length - 1) { v.legT = 1; v.t = 1; v.parcel.visible = false; } else { v.leg++; v.legT = 0; } }
+      const p0 = v.pts[Math.min(v.leg, v.pts.length - 2)], p1 = v.pts[Math.min(v.leg, v.pts.length - 2) + 1];
+      tmp.lerpVectors(p0, p1, Math.min(v.legT, 1));
       const offset = (villagers.indexOf(v) % 3 - 1) * .5;
-      v.g.position.set(tmp.x + offset, Math.abs(Math.sin(time * 10)) * .12, tmp.z + offset);
-      const look = s < .5 ? mid : b;
-      v.g.lookAt(look.x + offset, 0, look.z + offset);
-      if (v.t >= 1) v.parcel.visible = false;
+      v.g.position.set(tmp.x + offset, v.t < 1 ? Math.abs(Math.sin(time * 10)) * .12 : 0, tmp.z + offset);
+      v.g.rotation.set(0, Math.atan2(p1.x - p0.x, p1.z - p0.z), 0);  // stay upright, face walking direction
     } else {
       v.g.position.y = 0;
     }
