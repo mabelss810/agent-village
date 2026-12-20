@@ -19,3 +19,6 @@ Goal: let the cloud agent post pins without the Mac, using an official key.
 ## After approval (Keymaster)
 - The access token goes into a **cloud environment secret**, never into this repo.
 - The cloud Pin Designer then posts directly and the Mac Pin Poster is turned off.
+
+## Status
+- 2026-12-20: App "Paws & Planners Publisher" submitted (app ID 1658611). **Trial access pending.**
