@@ -10,6 +10,7 @@ Goal: let the cloud agent post pins without the Mac, using an official key.
 ## Draft answers
 - **App name:** Paws & Planners Publisher
 - **Company / website:** Paws & Planners — https://payhip.com/PawsPlanners
+- **Privacy policy:** https://payhip.com/PawsPlanners/blog/news/privacy-policy-paws-planners (Payhip blog post; Pinterest requires the company name in the URL)
 - **App description:** An internal tool that publishes original pins for our own Pinterest business account (pawsplanners). We design printable student planners and post pin images that link to our own product page. The app only manages our own account: it creates pins and boards and reads our own pin analytics. It does not access other users' data.
 - **Use case:** Content publishing + analytics for own account.
 - **Scopes needed:** `boards:read`, `boards:write`, `pins:read`, `pins:write`, `user_accounts:read`
