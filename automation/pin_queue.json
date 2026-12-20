@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "id": "2026-12-20-a",
+    "page": 5,
+    "theme": "navy",
+    "kicker": "finals week",
+    "title": "Finals week, <em>planned</em>",
+    "sub": "A 2-week exam prep checklist",
+    "tag": "2 weeks to exam day",
+    "pin_title": "Finals Week Study Plan: Printable Exam Prep Checklist",
+    "description": "Break finals week into steps: what to do 2 weeks before, 1 week before, the night before and after the exam. Instant PDF download. #finalsweek #examprep #studyplanner",
+    "board": "Exam Prep",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-20-b",
+    "page": 2,
+    "theme": "lavender",
+    "kicker": "new semester",
+    "title": "Start the term <em>organized</em>",
+    "sub": "Classes, goal grades & key dates",
+    "tag": "semester overview",
+    "pin_title": "New Semester Planner Page: Classes, Goals and Key Dates",
+    "description": "Set up your whole semester on one printable page: classes, professors, goal grades, monthly key dates and big deadlines. Print at home or use in GoodNotes. #newsemester #semesterplanner #collegeorganization",
+    "board": "College Organization",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-20-c",
+    "page": 3,
+    "theme": "peach",
+    "kicker": "time management",
+    "title": "Plan your week in <em>10 minutes</em>",
+    "sub": "Goals, tasks & study-hour bubbles",
+    "tag": "+ habit tracker",
+    "pin_title": "Weekly Study Planner for Better Time Management",
+    "description": "Weekly goals, deadlines, daily tasks, study-hour bubbles and a habit tracker on one printable page. Instant PDF download. #timemanagement #studyhabits #weeklyplanner",
+    "board": "Study Planners",
+    "status": "rendered"
+  }
+]
