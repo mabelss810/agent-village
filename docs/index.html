@@ -110,6 +110,8 @@ const AGENTS = [
     role: 'Sells the Semester Study Kit ($4.99) on Payhip', file: 'teams/studio-planners.md' },
   { id: 'bank', name: 'Bank', who: 'Banker (coming soon)', color: '#ece3c8', roof: '#b9a46a', pos: [22, 2], size: [4, 3, 4], columns: true, sleepy: true,
     role: 'Will track the money. Asleep until the first sale.', file: 'ACCOUNTS.md' },
+  { id: 'clip', name: 'Clipping Studio', who: 'Clip Scout ✂️☁️', color: '#ffe3e8', roof: '#d36b86', pos: [-19, -15], size: [5, 3.5, 4],
+    role: 'Scouts licensed clipping campaigns that pay per view. Scouting only for now.', file: 'agents/clip-scout.md' },
   { id: 'keys', name: 'Key Tower', who: 'Keymaster', color: '#e7e1f1', roof: '#8f7fbf', pos: [-22, 2], size: [3, 6, 3],
     role: 'Keeps API keys safe (never in the code)', file: 'automation/PINTEREST_API.md' },
 ];
@@ -214,6 +216,8 @@ function pipeline() {
   setTimeout(() => trip(V.poster, 'shop', true), 6000);  // poster sends visitors to the shop
   setTimeout(() => trip(V.fiscal, 'designer'), 3000);     // fiscal checks the studio
   setTimeout(() => trip(V.mayor, 'research'), 9000);      // mayor asks for ideas
+  setTimeout(() => trip(V.clip, 'fiscal', true), 4500);   // scout brings campaigns to the fiscal
+  setTimeout(() => trip(V.clip, 'mayor', true), 12000);   // ...then reports to the mayor
 }
 setInterval(pipeline, 16000); setTimeout(pipeline, 1500);
 
@@ -236,7 +240,7 @@ renderer.domElement.addEventListener('pointermove', e => {
   renderer.domElement.style.cursor = ray.intersectObjects(clickable).length ? 'pointer' : 'grab';
 });
 
-const DATA = { queue: [], log: [], mayor: null, commits: [] };
+const DATA = { queue: [], log: [], mayor: null, clip: null, commits: [] };
 function openPanel(a) {
   let extra = '';
   if (a.id === 'designer') {
@@ -251,6 +255,9 @@ function openPanel(a) {
     extra = DATA.mayor ? `<p><b>Latest report:</b> <a target="_blank" href="${DATA.mayor.html_url}">${DATA.mayor.name}</a></p>` : '';
   } else if (a.id === 'shop') {
     extra = '<p><a target="_blank" href="https://payhip.com/b/24S5l">See the Semester Study Kit →</a></p>';
+  } else if (a.id === 'clip') {
+    extra = DATA.clip ? `<p><b>Latest scouting report:</b> <a target="_blank" href="${DATA.clip.html_url}">${DATA.clip.name}</a></p>` : '<p>First scouting report coming soon.</p>';
+    extra += '<p>Accounts get created only once a good, licensed campaign keeps showing up.</p>';
   } else if (a.id === 'keys') {
     extra = '<p>Pinterest API app submitted, Trial access pending.</p>';
   }
@@ -273,6 +280,10 @@ async function load() {
   try {
     const files = await fetch(`https://api.github.com/repos/${REPO}/contents/reports/mayor`).then(r => r.json());
     if (Array.isArray(files)) DATA.mayor = files.filter(f => f.name.endsWith('.md')).sort((a, b) => a.name < b.name ? 1 : -1)[0];
+  } catch (e) {}
+  try {
+    const files = await fetch(`https://api.github.com/repos/${REPO}/contents/reports/clipping`).then(r => r.json());
+    if (Array.isArray(files)) DATA.clip = files.filter(f => f.name.endsWith('.md')).sort((a, b) => a.name < b.name ? 1 : -1)[0];
   } catch (e) {}
   try {
     const commits = await fetch(`https://api.github.com/repos/${REPO}/commits?per_page=8`).then(r => r.json());
