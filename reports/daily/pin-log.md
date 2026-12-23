@@ -7,3 +7,6 @@
 | 2026-12-23 | 2026-12-20-a | Finals Week Study Plan: Printable Exam Prep Checklist | Exam Prep | published |
 | 2026-12-23 | 2026-12-20-b | New Semester Planner Page: Classes, Goals and Key Dates | College Organization | published |
 | 2026-12-23 | 2026-12-20-c | Weekly Study Planner for Better Time Management | Study Planners | published |
+| 2026-12-23 | 2026-12-20-d | Assignment Tracker Printable to Beat Procrastination | College Organization | published |
+| 2026-12-23 | 2026-12-20-e | Semester Overview Page for Setting GPA Goals | Study Planners | published |
+| 2026-12-23 | 2026-12-20-f | Weekly Study Planner for iPad and GoodNotes | Study Planners | published |
