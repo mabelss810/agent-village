@@ -4,3 +4,6 @@
 |---|---|---|---|---|
 | 2026-12-20 | 2026-12-20-a | Finals Week Study Plan: Printable Exam Prep Checklist | Exam Prep | blocked: publish stuck at 17% "Publicando" for 4+ min and Chrome extension kept disconnecting; pin not on profile when checked. Check profile for a late duplicate before re-posting. b and c not attempted. |
 | 2026-12-21 | 2026-12-20-a | Finals Week Study Plan: Printable Exam Prep Checklist | Exam Prep | blocked: Claude in Chrome extension not connected (navigate timed out, then "not connected" on retries); nothing published, b and c not attempted, queue left as rendered. A tab may have been left open in Chrome by this run. |
+| 2026-12-23 | 2026-12-20-a | Finals Week Study Plan: Printable Exam Prep Checklist | Exam Prep | published |
+| 2026-12-23 | 2026-12-20-b | New Semester Planner Page: Classes, Goals and Key Dates | College Organization | published |
+| 2026-12-23 | 2026-12-20-c | Weekly Study Planner for Better Time Management | Study Planners | published |
