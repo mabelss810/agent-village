@@ -76,5 +76,44 @@
     "description": "A weekly study planner page you can print or use in GoodNotes on your iPad. Instant PDF download. #goodnotes #ipadplanner #studyplanner",
     "board": "Study Planners",
     "status": "published"
+  },
+  {
+    "id": "2026-12-24-a",
+    "page": 2,
+    "theme": "sage",
+    "kicker": "back to school",
+    "title": "Back to school, <em>ready</em>",
+    "sub": "Plan your classes and key dates",
+    "tag": "semester overview",
+    "pin_title": "Back to School Semester Planner Printable",
+    "description": "Set up the new term on one printable page: classes, goal grades and key dates. Instant PDF download. #backtoschool #semesterplanner #collegeorganization",
+    "board": "College Organization",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-24-b",
+    "page": 3,
+    "theme": "lavender",
+    "kicker": "study habits",
+    "title": "Build study <em>habits</em> that stick",
+    "sub": "Weekly plan + habit tracker",
+    "tag": "weekly plan",
+    "pin_title": "Weekly Study Planner with Habit Tracker",
+    "description": "Plan weekly goals, daily tasks and study hours, then track your habits on the same printable page. Instant PDF download. #studyhabits #habittracker #studyplanner",
+    "board": "Study Planners",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-24-c",
+    "page": 5,
+    "theme": "peach",
+    "kicker": "exam prep",
+    "title": "Ace your exams, <em>step by step</em>",
+    "sub": "Exam prep checklist printable",
+    "tag": "exam prep",
+    "pin_title": "Exam Prep Checklist Printable for Finals",
+    "description": "A step-by-step exam prep checklist to take you from two weeks out to the day after your exam. Instant PDF download. #examprep #studytips #finalsweek",
+    "board": "Exam Prep",
+    "status": "rendered"
   }
 ]
