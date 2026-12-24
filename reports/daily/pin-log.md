@@ -10,3 +10,4 @@
 | 2026-12-23 | 2026-12-20-d | Assignment Tracker Printable to Beat Procrastination | College Organization | published |
 | 2026-12-23 | 2026-12-20-e | Semester Overview Page for Setting GPA Goals | Study Planners | published |
 | 2026-12-23 | 2026-12-20-f | Weekly Study Planner for iPad and GoodNotes | Study Planners | published |
+| 2026-12-24 | 2026-12-24-a | Back to School Semester Planner Printable | College Organization | blocked: Claude in Chrome extension not connected (3 tries); Pinterest never opened, nothing published, b and c not attempted, queue left as rendered. |
