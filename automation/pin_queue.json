@@ -115,5 +115,44 @@
     "description": "A step-by-step exam prep checklist to take you from two weeks out to the day after your exam. Instant PDF download. #examprep #studytips #finalsweek",
     "board": "Exam Prep",
     "status": "rendered"
+  },
+  {
+    "id": "2026-12-25-a",
+    "page": 4,
+    "theme": "lavender",
+    "kicker": "time management",
+    "title": "Every due date, <em>tracked</em>",
+    "sub": "Assignments and deadlines in one place",
+    "tag": "assignment tracker",
+    "pin_title": "Assignment Tracker Printable for Time Management",
+    "description": "Keep every assignment and due date on one printable page. Instant PDF download. #timemanagement #assignmenttracker #studyplanner",
+    "board": "College Organization",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-25-b",
+    "page": 5,
+    "theme": "sage",
+    "kicker": "procrastination",
+    "title": "Start studying <em>earlier</em>",
+    "sub": "A checklist from two weeks out to exam day",
+    "tag": "exam prep",
+    "pin_title": "Exam Prep Checklist to Stop Last-Minute Cramming",
+    "description": "Spread exam prep across two weeks with a step-by-step printable checklist. Instant PDF download. #procrastination #examprep #studytips",
+    "board": "Exam Prep",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-25-c",
+    "page": 2,
+    "theme": "navy",
+    "kicker": "iPad planning",
+    "title": "Your semester in <em>GoodNotes</em>",
+    "sub": "Classes, goals & key dates for iPad",
+    "tag": "semester overview",
+    "pin_title": "Semester Planner Page for iPad and GoodNotes",
+    "description": "Plan your classes, goal grades and key dates on one page you can print or use in GoodNotes. Instant PDF download. #goodnotes #ipadplanner #semesterplanner",
+    "board": "Study Planners",
+    "status": "rendered"
   }
 ]
