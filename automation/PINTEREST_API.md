@@ -14,11 +14,21 @@ Goal: let the cloud agent post pins without the Mac, using an official key.
 - **App description:** An internal tool that publishes original pins for our own Pinterest business account (pawsplanners). We design printable student planners and post pin images that link to our own product page. The app only manages our own account: it creates pins and boards and reads our own pin analytics. It does not access other users' data.
 - **Use case:** Content publishing + analytics for own account.
 - **Scopes needed:** `boards:read`, `boards:write`, `pins:read`, `pins:write`, `user_accounts:read`
-- **Redirect URI:** https://localhost/ (one-time token setup)
+- **Redirect URI:** `http://localhost:8085/` (must match exactly)
 
 ## After approval (Keymaster)
 - The access token goes into a **cloud environment secret**, never into this repo.
 - The cloud Pin Designer then posts directly and the Mac Pin Poster is turned off.
 
 ## Status
-- 2026-12-20: App "Paws & Planners Publisher" submitted (app ID 1658611). **Trial access pending.**
+- 2026-12-20: App "Paws & Planners Publisher" submitted (app ID 1658611). Trial access approved the same day.
+- 2026-12-25: Connector built: `pinterest_api.py` (offline tests in `test_pinterest_api.py`). Not connected to the account yet.
+
+## Path to Standard access
+1. Founder: add the redirect URI in the app's Configure tab, then run `setup` (secret goes into the Mac Keychain) and `login` (click Allow).
+2. `post` creates a test pin in Pinterest's sandbox.
+3. Record the screen while doing `login` and `post`. Pinterest wants to see the OAuth flow and a live API action; terminal recordings are accepted for sole users.
+4. My apps → Upgrade → upload the video.
+5. Once approved, run `login --production`, then `post --production --publish --limit 3` replaces Chrome posting.
+
+**Open question for the cloud:** access tokens last 30 days, and refreshing returns a new refresh token (60 days). Decide where the cloud keeps the renewed token before switching the Mac poster off.
