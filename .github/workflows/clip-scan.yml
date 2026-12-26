@@ -1,0 +1,28 @@
+name: Clip campaign scan
+
+on:
+  schedule:
+    - cron: "17 10 * * *"   # 06:17 in Manaus; the Clip Scout reads the result at 08:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: clip-scan
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 automation/clip_scan.py
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/clipping/data/latest.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Clip scan: live campaign data"
+          git pull --rebase
+          git push
