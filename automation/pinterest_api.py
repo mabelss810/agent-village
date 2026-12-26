@@ -180,12 +180,14 @@ def post(env, publish=False, limit=1):
         return print("No pins waiting.")
     known = get_boards(env)
     for pin in waiting:
-        if pin["board"] not in known:
+        # The sandbox lists no boards but still rejects used names, so each test gets a new one.
+        board = pin["board"] if env == "production" else f"Sandbox test {time.strftime('%m%d-%H%M%S')}"
+        if board not in known:
             if env != "sandbox":
-                sys.exit(f"Board not found: {pin['board']}")
-            known[pin["board"]] = api(env, "POST", "/boards", {"name": pin["board"]})["id"]
+                sys.exit(f"Board not found: {board}")
+            known[board] = api(env, "POST", "/boards", {"name": board})["id"]
         # No automatic retry: a timeout may still have created the pin.
-        made = api(env, "POST", "/pins", pin_payload(pin, known[pin["board"]]))
+        made = api(env, "POST", "/pins", pin_payload(pin, known[board]))
         print(f"{'Published' if publish else 'Test pin created'}: {pin['pin_title']} (pin {made['id']})")
         if publish:
             pin["status"] = "published"

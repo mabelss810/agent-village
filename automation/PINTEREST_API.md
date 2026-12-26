@@ -22,7 +22,7 @@ Goal: let the cloud agent post pins without the Mac, using an official key.
 
 ## Status
 - 2026-12-20: App "Paws & Planners Publisher" submitted (app ID 1658611). Trial access approved the same day.
-- 2026-12-25: Connector built: `pinterest_api.py` (offline tests in `test_pinterest_api.py`). Not connected to the account yet.
+- 2026-12-25: Connector built: `pinterest_api.py` (offline tests in `test_pinterest_api.py`). Connected to the sandbox as @pawsplanners; first sandbox test pin created and read back. Next: record the demo video.
 
 ## Path to Standard access
 1. Founder: add the redirect URI in the app's Configure tab, then run `setup` (secret goes into the Mac Keychain) and `login` (click Allow).
