@@ -11,7 +11,7 @@ changes with --production --publish, which needs Standard access: with Trial acc
 nobody but the account owner can see the pins.
 Secrets live in the Keychain and are never printed or written to the repo.
 """
-import argparse, base64, getpass, http.server, json, re, secrets, ssl, subprocess, sys, time
+import argparse, base64, http.server, json, re, secrets, ssl, subprocess, sys, time
 import urllib.error, urllib.parse, urllib.request, webbrowser
 from datetime import date
 from pathlib import Path
@@ -101,9 +101,16 @@ def api(env, method, path, payload=None):
 
 # ---------- commands ----------
 def setup(_):
-    print("Paste the app secret key from developers.pinterest.com (it stays hidden), then press Enter.")
-    key_set("app-secret", getpass.getpass("App secret: ").strip())
-    print("Saved in your Mac's Keychain.")
+    print("On developers.pinterest.com, click the copy icon next to the app secret key.")
+    while True:
+        input("Copied it? Just press Enter here (no pasting needed): ")
+        value = subprocess.run(["pbpaste"], capture_output=True, text=True).stdout.strip()
+        if re.fullmatch(r"[A-Za-z0-9_\-]{20,80}", value):
+            break
+        print(f"That doesn't look like the key ({len(value)} characters copied). Click the copy icon and try again.")
+    key_set("app-secret", value)
+    subprocess.run(["pbcopy"], input="", text=True)   # don't leave the secret on the clipboard
+    print(f"Got it: {len(value)} characters, saved in your Mac's Keychain.")
 
 
 def login(env):
