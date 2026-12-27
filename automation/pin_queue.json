@@ -154,5 +154,44 @@
     "description": "Plan your classes, goal grades and key dates on one page you can print or use in GoodNotes. Instant PDF download. #goodnotes #ipadplanner #semesterplanner",
     "board": "Study Planners",
     "status": "rendered"
+  },
+  {
+    "id": "2026-12-27-a",
+    "page": 3,
+    "theme": "sage",
+    "kicker": "finals week",
+    "title": "Finals week, one <em>week</em> at a time",
+    "sub": "Weekly goals, tasks & study-hour bubbles",
+    "tag": "weekly plan",
+    "pin_title": "Weekly Study Planner for Finals Week",
+    "description": "Plan finals week with weekly goals, deadlines, daily tasks and study-hour bubbles on one printable page. Instant PDF download. #finalsweek #weeklyplanner #studyplanner",
+    "board": "Exam Prep",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-27-b",
+    "page": 4,
+    "theme": "navy",
+    "kicker": "GPA goals",
+    "title": "Track the work behind your <em>GPA</em>",
+    "sub": "Every assignment and due date in one place",
+    "tag": "assignment tracker",
+    "pin_title": "Assignment Tracker Printable for Reaching GPA Goals",
+    "description": "Log every assignment and due date on one printable page to stay on top of your grades. Instant PDF download. #gpagoals #assignmenttracker #collegeorganization",
+    "board": "College Organization",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-27-c",
+    "page": 3,
+    "theme": "navy",
+    "kicker": "back to school",
+    "title": "Plan week one, <em>calmly</em>",
+    "sub": "A weekly planner you can print or use in GoodNotes",
+    "tag": "weekly plan",
+    "pin_title": "Back to School Weekly Planner Printable",
+    "description": "Plan your first week back with weekly goals, daily tasks, study hours and a habit tracker. Print it or use it in GoodNotes. #backtoschool #weeklyplanner #studyhabits",
+    "board": "Study Planners",
+    "status": "rendered"
   }
 ]
