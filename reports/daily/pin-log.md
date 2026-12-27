@@ -14,3 +14,6 @@
 | 2026-12-25 | 2026-12-24-a | Back to School Semester Planner Printable | College Organization | blocked: Mac asleep (lid closed, on battery), network and Chrome connection kept dropping; pin form never loaded, nothing uploaded or published, b and c not attempted, queue left as rendered. |
 | 2026-12-26 | 2026-12-24-a | Back to School Semester Planner Printable | College Organization | published |
 | 2026-12-26 | 2026-12-24-b | Weekly Study Planner with Habit Tracker | Study Planners | blocked: Mac asleep (lid closed, on battery), Chrome connection dropped after the form was filled; Publicar never clicked, an unpublished Pinterest draft may remain, c not attempted, b and c left as rendered. |
+| 2026-12-27 | 2026-12-24-b | Weekly Study Planner with Habit Tracker | Study Planners | published |
+| 2026-12-27 | 2026-12-24-c | Exam Prep Checklist Printable for Finals | Exam Prep | published |
+| 2026-12-27 | 2026-12-25-a | Assignment Tracker Printable for Time Management | College Organization | published |
