@@ -193,5 +193,44 @@
     "description": "Plan your first week back with weekly goals, daily tasks, study hours and a habit tracker. Print it or use it in GoodNotes. #backtoschool #weeklyplanner #studyhabits",
     "board": "Study Planners",
     "status": "rendered"
+  },
+  {
+    "id": "2026-12-28-a",
+    "page": 5,
+    "theme": "lavender",
+    "kicker": "study habits",
+    "title": "Study smarter before <em>exams</em>",
+    "sub": "A checklist from two weeks out to the day after",
+    "tag": "exam prep",
+    "pin_title": "Exam Prep Checklist Printable for Smarter Studying",
+    "description": "Build better study habits with a step-by-step exam prep checklist: two weeks before, one week before, the night before and after. Instant PDF download. #studyhabits #examprep #studytips",
+    "board": "Exam Prep",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-28-b",
+    "page": 2,
+    "theme": "peach",
+    "kicker": "time management",
+    "title": "See the big dates <em>early</em>",
+    "sub": "Key dates, deadlines & goal grades",
+    "tag": "semester overview",
+    "pin_title": "Semester Overview Planner Page for Key Dates and Deadlines",
+    "description": "Map out monthly key dates, big deadlines, classes and goal grades on one printable semester page. Instant PDF download. #timemanagement #semesterplanner #studyplanner",
+    "board": "College Organization",
+    "status": "rendered"
+  },
+  {
+    "id": "2026-12-28-c",
+    "page": 4,
+    "theme": "peach",
+    "kicker": "finals week",
+    "title": "Finals week, no <em>surprises</em>",
+    "sub": "Every assignment and due date in one place",
+    "tag": "assignment tracker",
+    "pin_title": "Assignment Tracker Printable for Finals Week",
+    "description": "Keep every assignment and due date on one printable page so nothing catches you off guard in finals week. Instant PDF download. #finalsweek #assignmenttracker #collegeorganization",
+    "board": "College Organization",
+    "status": "rendered"
   }
 ]
