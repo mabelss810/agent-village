@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-30T17:40+00:00",
+ "scanned_at": "2026-12-31T17:54+00:00",
  "listed": 127,
  "campaigns": [
   {
@@ -11,8 +11,8 @@
    "rate": "Up to $1.35 per 1,000 views; varies by audience country",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 7000.0,
-   "left": 2529.71,
-   "left_pct": 36,
+   "left": 2099.41,
+   "left_pct": 30,
    "launched": "Dec 19, 2026",
    "category": "News \\& Politics",
    "payouts": [
@@ -58,6 +58,26 @@
    "brief": "Clip Time SKARS LYRIC CLIPPING CAMPAIGN Join the Skars lyric campaign! Turn his music into captivating lyric edits, share them across social media, and get paid for the views you generate. 1 $- 1000views"
   },
   {
+   "id": "eaa90991-b29d-4713-9985-92e2f5b72912",
+   "url": "https://contentrewards.com/c/campaigns/eaa90991-b29d-4713-9985-92e2f5b72912",
+   "name": "pips.orbs.world | Free Games, Play Now",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.50 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube",
+   "budget": 2000.0,
+   "left": 1992.28,
+   "left_pct": 100,
+   "launched": "Dec 30, 2026",
+   "category": "Gaming",
+   "payouts": [
+    "TikTok: $1.50 per 1,000 views; min payout $1.00; max payout $100.00",
+    "Instagram: $1.50 per 1,000 views; min payout $1.00; max payout $100.00",
+    "YouTube: $1.50 per 1,000 views; min payout $1.00; max payout $100.00"
+   ],
+   "brief": "NXID pips.orbs.world | Free Games, Play Now Make short videos of yourself playing Pips, a free browser arcade. Dozens of original games, no download, instant play. Show real gameplay and say Pips. Face or faceless with voiceover. Play: https://pips.orbs.world/?utm_source=whop&utm_medium=ugc&utm_campaign=whop01&audience=brief"
+  },
+  {
    "id": "66e35ada-546a-4fb6-be9e-9974798c03f3",
    "url": "https://contentrewards.com/c/campaigns/66e35ada-546a-4fb6-be9e-9974798c03f3",
    "name": "Countdown NYE '26 | Repository Edits + Reposts",
@@ -66,7 +86,7 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 2000.0,
-   "left": 1494.3,
+   "left": 1493.71,
    "left_pct": 75,
    "launched": "Dec 4, 2026",
    "category": "Music",
@@ -85,8 +105,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 1150.0,
-   "left": 1064.91,
-   "left_pct": 93,
+   "left": 1061.22,
+   "left_pct": 92,
    "launched": "Nov 24, 2026",
    "category": "Music",
    "payouts": [
@@ -97,6 +117,25 @@
    "brief": "Artist Influence Jamie Jones x Emmanuel Jal - Shawang | Live Footag Get paid per view to clip Jamie Jones x Emmanuel Jal's \"Shawang\" on TikTok, IG Reels & YT Shorts. Official live footage from Jamie's world tour: land the chant as the crowd goes up. Performance, quotes, on the road, Track ID & collab edits. Read brief below."
   },
   {
+   "id": "d2faac69-c6a1-45e9-9c12-6e31055a700d",
+   "url": "https://contentrewards.com/c/campaigns/d2faac69-c6a1-45e9-9c12-6e31055a700d",
+   "name": "DJMIAMI - Vive Bonito | Beach/Lyric/Spanish Edits",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.00 per 1,000 views",
+   "platforms": "TikTok, Instagram",
+   "budget": 1100.0,
+   "left": 991.92,
+   "left_pct": 90,
+   "launched": "Nov 19, 2026",
+   "category": "Music",
+   "payouts": [
+    "TikTok: $1.00 per 1,000 views; min payout $1.00; max payout $150.00",
+    "Instagram: $1.00 per 1,000 views; min payout $1.00; max payout $150.00"
+   ],
+   "brief": "Artist Influence DJMIAMI - Vive Bonito | Beach/Lyric/Spanish Edits Get paid per view to clip DJMIAMI's \"Vive Bonito\" on TikTok. Spanish quote & buenos días posts, line-by-line lyric videos, and beach/travel lifestyle edits with \"Vive bonito\" on screen. Sunset vibes, warm and shareable. Multiple posts allowed. Read brief below. Max Payout $200+"
+  },
+  {
    "id": "508cacc7-530a-42f5-95b4-9b9c59488cbc",
    "url": "https://contentrewards.com/c/campaigns/508cacc7-530a-42f5-95b4-9b9c59488cbc",
    "name": "Will Clarke - Dance With Me | Drive Edits + Repost",
@@ -105,7 +144,7 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 1150.0,
-   "left": 892.88,
+   "left": 891.63,
    "left_pct": 78,
    "launched": "Nov 17, 2026",
    "category": "Music",
@@ -116,25 +155,6 @@
    "brief": "Artist Influence Will Clarke - Dance With Me | Drive Edits + Repost Get paid per view to clip Will Clarke's \"Dance With Me\" on TikTok. Make high-energy edits from the official content repository, or rework and repost edits from our edit repo. Hook in 2s, biggest moment on the drop. Tag @djwillclarke. Multiple posts allowed. Read brief below. Max Payout $200+"
   },
   {
-   "id": "d2faac69-c6a1-45e9-9c12-6e31055a700d",
-   "url": "https://contentrewards.com/c/campaigns/d2faac69-c6a1-45e9-9c12-6e31055a700d",
-   "name": "DJMIAMI - Vive Bonito | Beach/Lyric/Spanish Edits",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00 per 1,000 views",
-   "platforms": "TikTok, Instagram",
-   "budget": 1100.0,
-   "left": 997.11,
-   "left_pct": 91,
-   "launched": "Nov 19, 2026",
-   "category": "Music",
-   "payouts": [
-    "TikTok: $1.00 per 1,000 views; min payout $1.00; max payout $150.00",
-    "Instagram: $1.00 per 1,000 views; min payout $1.00; max payout $150.00"
-   ],
-   "brief": "Artist Influence DJMIAMI - Vive Bonito | Beach/Lyric/Spanish Edits Get paid per view to clip DJMIAMI's \"Vive Bonito\" on TikTok. Spanish quote & buenos días posts, line-by-line lyric videos, and beach/travel lifestyle edits with \"Vive bonito\" on screen. Sunset vibes, warm and shareable. Multiple posts allowed. Read brief below. Max Payout $200+"
-  },
-  {
    "id": "1db63081-715e-4e04-9b11-fbc1d4e8e700",
    "url": "https://contentrewards.com/c/campaigns/1db63081-715e-4e04-9b11-fbc1d4e8e700",
    "name": "Basic Clipping",
@@ -143,7 +163,7 @@
    "rate": "$0.50–$1.00 per 1,000 views; varies by platform",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 268400.35,
-   "left": 3256.78,
+   "left": 1601.85,
    "left_pct": 1,
    "launched": "May 6, 2026",
    "category": "Technology",
@@ -163,8 +183,8 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 120000.0,
-   "left": 115919.35,
-   "left_pct": 97,
+   "left": 115518.54,
+   "left_pct": 96,
    "launched": "Dec 17, 2026",
    "category": "Entertainment",
    "payouts": [
@@ -173,6 +193,25 @@
     "YouTube: $1.50 per 1,000 views; min payout $3.00; max payout $350.00"
    ],
    "brief": "Clip Farm Modo Rips Clipping Modo Rips is a new app from Modo. You open packs to pull cards and prizes. We made a video. People dressed as Pikachu rip cards in a movie theater. Clip the best pulls and the big hype. You earn money for every view."
+  },
+  {
+   "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
+   "url": "https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e",
+   "name": "GTA 6 x Foltyn",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.50 per 1,000 views",
+   "platforms": "TikTok, YouTube",
+   "budget": 4500.0,
+   "left": 1936.53,
+   "left_pct": 43,
+   "launched": "Dec 22, 2026",
+   "category": "Gaming",
+   "payouts": [
+    "TikTok: $1.50 per 1,000 views; min payout $30.00; max payout $300.00",
+    "YouTube: $1.50 per 1,000 views; min payout $37.50; max payout $300.00"
+   ],
+   "brief": "Clipping Hall of Fame GTA 6 x Foltyn Clip any Foltyn GTA 6 video and get paid!"
   },
   {
    "id": "9994e5a7-0b76-4ff9-92ee-3d86a9640abf",
@@ -191,23 +230,23 @@
    "brief": "Reach $30,000 Lacy Pool Campaign Clip Lacy and get paid from the pool! This month's Lacy campaign runs across TikTok, Instagram Reels, YouTube Shorts and X. Read the Rules & Requirements: https://reachclipping.whop.site/brief/Vv9Z2oFFG0FCtPJY8ovUhXtY"
   },
   {
-   "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
-   "url": "https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e",
-   "name": "GTA 6 x Foltyn",
+   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "name": "Terror on Tubi Clipping",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
-   "rate": "$1.50 per 1,000 views",
-   "platforms": "TikTok, YouTube",
-   "budget": 4500.0,
-   "left": 2608.76,
-   "left_pct": 58,
-   "launched": "Dec 22, 2026",
-   "category": "Gaming",
+   "rate": "$3.00 per 1,000 views",
+   "platforms": "TikTok, Instagram",
+   "budget": 7500.0,
+   "left": 703.86,
+   "left_pct": 9,
+   "launched": "Dec 21, 2026",
+   "category": "Movies \\& TV, Entertainment",
    "payouts": [
-    "TikTok: $1.50 per 1,000 views; min payout $30.00; max payout $300.00",
-    "YouTube: $1.50 per 1,000 views; min payout $37.50; max payout $300.00"
+    "TikTok: $3.00 per 1,000 views; min payout $6.00; max payout $200.00",
+    "Instagram: $3.00 per 1,000 views; min payout $6.00; max payout $200.00"
    ],
-   "brief": "Clipping Hall of Fame GTA 6 x Foltyn Clip any Foltyn GTA 6 video and get paid!"
+   "brief": "ClipLaunch Terror on Tubi Clipping This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi."
   },
   {
    "id": "1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b",
@@ -218,72 +257,14 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok",
    "budget": 1000.0,
-   "left": 525.48,
-   "left_pct": 53,
+   "left": 523.29,
+   "left_pct": 52,
    "launched": "Dec 22, 2026",
    "category": "Music",
    "payouts": [
     "TikTok: $1.00 per 1,000 views; min payout $1.00; max payout $100.00"
    ],
    "brief": "TikCut Lindsey Stirling [8631] Clippers will post TikTok videos from the content folder provided set to the official audio. Mute the clip and use the tiktok audio link provided."
-  },
-  {
-   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "name": "Terror on Tubi Clipping",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$3.00 per 1,000 views",
-   "platforms": "TikTok, Instagram",
-   "budget": 7500.0,
-   "left": 1197.48,
-   "left_pct": 16,
-   "launched": "Dec 21, 2026",
-   "category": "Movies \\& TV, Entertainment",
-   "payouts": [
-    "TikTok: $3.00 per 1,000 views; min payout $3.00; max payout $200.00",
-    "Instagram: $3.00 per 1,000 views; min payout $3.00; max payout $200.00"
-   ],
-   "brief": "ClipLaunch Terror on Tubi Clipping This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi."
-  },
-  {
-   "id": "2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
-   "url": "https://contentrewards.com/c/campaigns/2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
-   "name": "WatchMeWin Clipping",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$0.50–$0.80 per 1,000 views; varies by platform",
-   "platforms": "Instagram, TikTok",
-   "budget": 47196.0,
-   "left": 266.51,
-   "left_pct": 1,
-   "launched": "Feb 20, 2026",
-   "category": "Entertainment",
-   "payouts": [
-    "Instagram: $0.80 per 1,000 views; min payout $2.00; max payout $50.00",
-    "TikTok: $0.50 per 1,000 views; min payout $2.00; max payout $50.00"
-   ],
-   "brief": null
-  },
-  {
-   "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
-   "url": "https://contentrewards.com/c/campaigns/5e1554aa-c435-4ae9-8430-7f251f60bc13",
-   "name": "My Mini Pregnant Doll V5 Clipping",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00–$1.15 per 1,000 views; varies by platform",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 30000.0,
-   "left": 18004.09,
-   "left_pct": 60,
-   "launched": "Dec 26, 2026",
-   "category": "Consumer Brand",
-   "payouts": [
-    "TikTok: $1.15 per 1,000 views; min payout $1.15; max payout $500.00",
-    "Instagram: $1.15 per 1,000 views; min payout $1.15; max payout $500.00",
-    "YouTube: $1.00 per 1,000 views; min payout $2.50; max payout $500.00"
-   ],
-   "brief": "Clip Influence My Mini Pregnant Doll V5 Clipping Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama."
   },
   {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
@@ -294,8 +275,8 @@
    "rate": "Up to $2.40 per 1,000 views; varies by audience country",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 46167.72,
-   "left": 34163.31,
-   "left_pct": 74,
+   "left": 20951.71,
+   "left_pct": 45,
    "launched": "Dec 3, 2026",
    "category": "Entertainment",
    "payouts": [
@@ -306,25 +287,65 @@
    "brief": "Clipping Culture SEGA - STRANGER THAN HEAVEN Minami Story Trailer Clip the best moments from the new Minami Story Trailer. Post to TikTok, Instagram, and YouTube Shorts."
   },
   {
+   "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
+   "url": "https://contentrewards.com/c/campaigns/5e1554aa-c435-4ae9-8430-7f251f60bc13",
+   "name": "My Mini Pregnant Doll V5 Clipping",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.00 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube",
+   "budget": 30000.0,
+   "left": 13952.63,
+   "left_pct": 47,
+   "launched": "Dec 26, 2026",
+   "category": "Consumer Brand",
+   "payouts": [
+    "TikTok: $1.00 per 1,000 views; min payout $1.10; max payout $500.00",
+    "Instagram: $1.00 per 1,000 views; min payout $1.10; max payout $500.00",
+    "YouTube: $1.00 per 1,000 views; min payout $2.50; max payout $500.00"
+   ],
+   "brief": "Clip Influence My Mini Pregnant Doll V5 Clipping Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama."
+  },
+  {
    "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
    "url": "https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467",
    "name": "Bringing Extinct Animals Back to Life",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
-   "rate": "$0.75 per 1,000 views",
+   "rate": "$0.50 per 1,000 views",
    "platforms": "Instagram, TikTok, YouTube, X",
    "budget": 20000.0,
-   "left": 11594.93,
-   "left_pct": 58,
+   "left": 5889.57,
+   "left_pct": 29,
    "launched": "Dec 23, 2026",
    "category": "Interview Podcast, Entertainment, Podcasts",
    "payouts": [
-    "Instagram: $0.75 per 1,000 views; min payout $2.00; max payout $200.00",
-    "TikTok: $0.75 per 1,000 views; min payout $2.00; max payout $200.00",
-    "YouTube: $0.75 per 1,000 views; min payout $2.00; max payout $200.00",
-    "X: $0.75 per 1,000 views; min payout $2.00; max payout $200.00"
+    "Instagram: $0.50 per 1,000 views; min payout $2.00; max payout $200.00",
+    "TikTok: $0.50 per 1,000 views; min payout $2.00; max payout $200.00",
+    "YouTube: $0.50 per 1,000 views; min payout $2.00; max payout $200.00",
+    "X: $0.50 per 1,000 views; min payout $2.00; max payout $200.00"
    ],
    "brief": "ClipHaus Bringing Extinct Animals Back to Life What if we could bring extinct animals back to life? 🦣🧬 Clip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back. Turn mind-blowing conversations into short clips!"
+  },
+  {
+   "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "name": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.00 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube",
+   "budget": 10000.0,
+   "left": 5815.41,
+   "left_pct": 58,
+   "launched": "Dec 24, 2026",
+   "category": "Gaming",
+   "payouts": [
+    "TikTok: $1.00 per 1,000 views; min payout $1.50; max payout $150.00",
+    "Instagram: $1.00 per 1,000 views; min payout $1.50; max payout $150.00",
+    "YouTube: $1.00 per 1,000 views; min payout $1.50; max payout $150.00"
+   ],
+   "brief": "ClipHaus COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball Create entertaining League of Legends clips featuring Coinbase’s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits."
   },
   {
    "id": "0afd04db-e183-4411-9957-0b890ef272b5",
@@ -335,7 +356,7 @@
    "rate": "$0.80 per 1,000 views",
    "platforms": "TikTok, Instagram, X",
    "budget": 26300.0,
-   "left": 6699.97,
+   "left": 6619.99,
    "left_pct": 25,
    "launched": "Sep 22, 2026",
    "category": "Entertainment",
@@ -347,26 +368,6 @@
    "brief": "Arabic Clipping Call of Duty MW4 عربي V2 🔥 Call of Duty MW4 انضم إلى حملة كليبينغ انشر مقاطع قصيرة عن اللعبة على حساباتك، واحصل على أرباح حسب عدد المشاهدات المحتوى جاهز عليك ان تقص و تنزل فقط"
   },
   {
-   "id": "de90f251-a49f-420d-af26-1da73ba09e8f",
-   "url": "https://contentrewards.com/c/campaigns/de90f251-a49f-420d-af26-1da73ba09e8f",
-   "name": "Clips Hablando - 1$ por cada 1000 visitas",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$0.25–$1.00 per 1,000 views; varies by platform",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 10000.0,
-   "left": 2542.71,
-   "left_pct": 25,
-   "launched": "Dec 24, 2026",
-   "category": "Personal Brand",
-   "payouts": [
-    "TikTok: $0.30 per 1,000 views; min payout $7.50; max payout $50.00",
-    "Instagram: $1.00 per 1,000 views; min payout $10.00; max payout $100.00",
-    "YouTube: $0.25 per 1,000 views; min payout $5.00; max payout $35.00"
-   ],
-   "brief": "Carlos Esparraga Clipping Clips Hablando - 1$ por cada 1000 visitas Gana dinero clipeando a Carlos Esparraga."
-  },
-  {
    "id": "18496202-6029-4a29-a44c-9fc33678fcb9",
    "url": "https://contentrewards.com/c/campaigns/18496202-6029-4a29-a44c-9fc33678fcb9",
    "name": "Call of Duty MW4 (en Français)",
@@ -375,7 +376,7 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram, X",
    "budget": 23000.0,
-   "left": 3139.03,
+   "left": 3124.6,
    "left_pct": 14,
    "launched": "Aug 7, 2026",
    "category": "Entertainment",
@@ -387,63 +388,24 @@
    "brief": "French Clipping Call of Duty MW4 (en Français) Rejoins la campagne de clipping française officielle de Call of Duty MW4🔥 Poste des clips sur MW4, et gagne de l'argent 💸"
   },
   {
-   "id": "6a48403c-e909-4a85-acab-c76af509fcd6",
-   "url": "https://contentrewards.com/c/campaigns/6a48403c-e909-4a85-acab-c76af509fcd6",
-   "name": "Julzzess Edits",
+   "id": "de90f251-a49f-420d-af26-1da73ba09e8f",
+   "url": "https://contentrewards.com/c/campaigns/de90f251-a49f-420d-af26-1da73ba09e8f",
+   "name": "Clips Hablando - 1$ por cada 1000 visitas",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
-   "rate": "$0.20 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube, X",
-   "budget": 1000.0,
-   "left": 893.31,
-   "left_pct": 89,
-   "launched": "Dec 28, 2026",
-   "category": "Entertainment",
-   "payouts": [
-    "TikTok: $0.20 per 1,000 views; min payout $1.00; max payout $100.00",
-    "Instagram: $0.20 per 1,000 views; min payout $1.00; max payout $100.00",
-    "YouTube: $0.20 per 1,000 views; min payout $1.00; max payout $100.00",
-    "X: $0.20 per 1,000 views; min payout $1.00; max payout $100.00"
-   ],
-   "brief": "meow Julzzess Edits Make comparison, looksmaxxing and lookalike edits of Jules (@julzzess). $0.20 per 1K approved views, 5K view minimum per clip. Post on TikTok, IG Reels or YT Shorts, tag @julzzess and tell viewers to follow her. Read the full guidelines (Google Doc) before posting"
-  },
-  {
-   "id": "d9aa9f9e-79d7-4e0a-81bd-57179f58c79a",
-   "url": "https://contentrewards.com/c/campaigns/d9aa9f9e-79d7-4e0a-81bd-57179f58c79a",
-   "name": "Viral.Clipz X Ahmed Al-Kadri",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$0.75 per 1,000 views",
-   "platforms": "YouTube, TikTok, Instagram",
-   "budget": 1400.0,
-   "left": 841.65,
-   "left_pct": 60,
-   "launched": "Dec 26, 2026",
-   "category": "Entertainment",
-   "payouts": [
-    "YouTube: $0.75 per 1,000 views; min payout $1.00; max payout $80.00",
-    "TikTok: $0.75 per 1,000 views; min payout $1.00; max payout $80.00",
-    "Instagram: $0.75 per 1,000 views; min payout $1.00; max payout $80.00"
-   ],
-   "brief": "Viral Clipz Viral.Clipz X Ahmed Al-Kadri 💪🏽 Help Ahmed Al Kadri take over the internet! Clip his funniest moments, wildest reactions, and most relatable jokes into viral content. Post across TikTok, Instagram Reels, and YouTube Shorts. Make people laugh, stop the scroll, and turn every clip into a potential viral hit! 🔥"
-  },
-  {
-   "id": "2950c5e8-e346-4494-9ebc-ed6665ff7b50",
-   "url": "https://contentrewards.com/c/campaigns/2950c5e8-e346-4494-9ebc-ed6665ff7b50",
-   "name": "$10,000 o13 Sound Pool Campaign",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00 per 1,000 views",
-   "platforms": "Instagram",
+   "rate": "$0.25–$1.00 per 1,000 views; varies by platform",
+   "platforms": "TikTok, Instagram, YouTube",
    "budget": 10000.0,
-   "left": 895.85,
-   "left_pct": 9,
-   "launched": "Dec 18, 2026",
-   "category": "Music",
+   "left": 2246.99,
+   "left_pct": 22,
+   "launched": "Dec 24, 2026",
+   "category": "Personal Brand",
    "payouts": [
-    "Instagram: $1.00 per 1,000 views; min payout $2.00; max payout $200.00"
+    "TikTok: $0.30 per 1,000 views; min payout $7.50; max payout $50.00",
+    "Instagram: $1.00 per 1,000 views; min payout $10.00; max payout $100.00",
+    "YouTube: $0.25 per 1,000 views; min payout $5.00; max payout $35.00"
    ],
-   "brief": "ClippedIn $10,000 o13 Sound Pool Campaign o13 Sound Pool: 13 songs, one budget. Pick one song per clip and use its official sound, all other audio muted. Caption must include \"Song by Artist\". 60%+ Tier 1 audience. $1 CPM, up to $200 per clip. Full rules and the song list in the guidelines."
+   "brief": "Carlos Esparraga Clipping Clips Hablando - 1$ por cada 1000 visitas Gana dinero clipeando a Carlos Esparraga."
   },
   {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
@@ -452,10 +414,10 @@
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
    "rate": "$2.00 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube",
+   "platforms": "TikTok, Instagram, YouTube, Facebook",
    "budget": 12431.0,
-   "left": 3340.81,
-   "left_pct": 27,
+   "left": 2226.67,
+   "left_pct": 18,
    "launched": "Nov 19, 2026",
    "category": "Music",
    "payouts": [
@@ -466,6 +428,24 @@
    "brief": "The Clip Ship Mumford & Sons / Chris Stapleton Live Performance Clip the live performance of Mumford & Sons and Chris Stapleton from the approved folder. Every clip should show that this crossover sounds even better live."
   },
   {
+   "id": "2950c5e8-e346-4494-9ebc-ed6665ff7b50",
+   "url": "https://contentrewards.com/c/campaigns/2950c5e8-e346-4494-9ebc-ed6665ff7b50",
+   "name": "$10,000 o13 Sound Pool Campaign",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.00 per 1,000 views",
+   "platforms": "Instagram",
+   "budget": 10000.0,
+   "left": 864.37,
+   "left_pct": 9,
+   "launched": "Dec 18, 2026",
+   "category": "Music",
+   "payouts": [
+    "Instagram: $1.00 per 1,000 views; min payout $2.00; max payout $200.00"
+   ],
+   "brief": "ClippedIn $10,000 o13 Sound Pool Campaign o13 Sound Pool: 13 songs, one budget. Pick one song per clip and use its official sound, all other audio muted. Caption must include \"Song by Artist\". 60%+ Tier 1 audience. $1 CPM, up to $200 per clip. Full rules and the song list in the guidelines."
+  },
+  {
    "id": "488d8a64-6c64-446d-8038-b74001934705",
    "url": "https://contentrewards.com/c/campaigns/488d8a64-6c64-446d-8038-b74001934705",
    "name": "Mad Honey Hunters of the Himalayas – Clips",
@@ -474,8 +454,8 @@
    "rate": "$0.70–$1.50 per 1,000 views; varies by platform",
    "platforms": "TikTok, Instagram, YouTube, Facebook, X",
    "budget": 11500.0,
-   "left": 2708.79,
-   "left_pct": 24,
+   "left": 2628.45,
+   "left_pct": 23,
    "launched": "Sep 24, 2026",
    "category": "Documentary, Entertainment, Movies \\& TV",
    "payouts": [
@@ -487,6 +467,27 @@
    "brief": "NM Trade Company BV Mad Honey Hunters of the Himalayas – Clips Post our clips of Nepal's honey hunters: men on rope ladders 200m up a cliff, harvesting wild mad honey. Best fit: documentary, rare food, expedition and travel pages. Also post our talking head clips and only Clip in English will be accepted"
   },
   {
+   "id": "796d5d55-c4ae-4172-9670-4afd85668a4d",
+   "url": "https://contentrewards.com/c/campaigns/796d5d55-c4ae-4172-9670-4afd85668a4d",
+   "name": "Clip Rex Orange County, No Comfort + North West",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.00 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube, X",
+   "budget": 10000.0,
+   "left": 1306.44,
+   "left_pct": 13,
+   "launched": "Oct 10, 2026",
+   "category": "Hip-Hop \\& Rap, Music",
+   "payouts": [
+    "TikTok: $1.00 per 1,000 views; min payout $2.00; max payout $100.00",
+    "Instagram: $1.00 per 1,000 views; min payout $2.00; max payout $100.00",
+    "YouTube: $1.00 per 1,000 views; min payout $2.00; max payout $100.00",
+    "X: $1.00 per 1,000 views; min payout $2.00; max payout $100.00"
+   ],
+   "brief": "D&S Distribution & Seeding Clip Rex Orange County, No Comfort + North West Clip the newest Call It A Day: Rex Orange County (just dropped, clip this first). Also open: Nepal on No Comfort Detours, plus one proven winner, North West on Call It A Day. TikTok, Reels, Shorts and X. $1 per 1K views, up to $100 a clip."
+  },
+  {
    "id": "40046522-56d9-45ad-9198-faea8eca90c6",
    "url": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6",
    "name": "GTA 6 Music Clipping Campaign",
@@ -495,8 +496,8 @@
    "rate": "$0.50 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 7850.69,
-   "left": 1085.58,
-   "left_pct": 14,
+   "left": 542.23,
+   "left_pct": 7,
    "launched": "Nov 8, 2026",
    "category": "Music",
    "payouts": [
@@ -514,7 +515,7 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 5000.0,
-   "left": 3345.03,
+   "left": 3326.04,
    "left_pct": 67,
    "launched": "Oct 9, 2026",
    "category": "Politics, News \\& Politics",
@@ -534,8 +535,8 @@
    "rate": "$0.10–$1.00 per 1,000 views; varies by platform",
    "platforms": "YouTube, TikTok, Instagram",
    "budget": 5000.0,
-   "left": 810.69,
-   "left_pct": 16,
+   "left": 761.64,
+   "left_pct": 15,
    "launched": "Aug 18, 2026",
    "category": "Personal Brand",
    "payouts": [
@@ -554,8 +555,8 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 4600.0,
-   "left": 1740.97,
-   "left_pct": 38,
+   "left": 1638.75,
+   "left_pct": 36,
    "launched": "Oct 31, 2026",
    "category": "Mobile App, Apps, Technology",
    "payouts": [
@@ -574,8 +575,8 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 4500.0,
-   "left": 3313.75,
-   "left_pct": 74,
+   "left": 3273.7,
+   "left_pct": 73,
    "launched": "Nov 3, 2026",
    "category": "Health \\& Wellness",
    "payouts": [
@@ -594,7 +595,7 @@
    "rate": "$1.65 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 4250.0,
-   "left": 130.96,
+   "left": 128.69,
    "left_pct": 3,
    "launched": "Nov 25, 2026",
    "category": "Sports",
@@ -614,8 +615,8 @@
    "rate": "$3.00 per 1,000 views",
    "platforms": "Instagram, TikTok, YouTube",
    "budget": 4000.0,
-   "left": 1261.55,
-   "left_pct": 32,
+   "left": 1161.59,
+   "left_pct": 29,
    "launched": "May 26, 2026",
    "category": "Technology",
    "payouts": [
@@ -634,7 +635,7 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 4000.0,
-   "left": 2818.5,
+   "left": 2815.51,
    "left_pct": 70,
    "launched": "Nov 26, 2026",
    "category": "Health \\& Wellness",
@@ -653,8 +654,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 4000.0,
-   "left": 489.46,
-   "left_pct": 12,
+   "left": 426.96,
+   "left_pct": 11,
    "launched": "Nov 8, 2026",
    "category": "Lifestyle",
    "payouts": [
@@ -672,8 +673,8 @@
    "rate": "$2.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube, Facebook",
    "budget": 3500.0,
-   "left": 1547.78,
-   "left_pct": 44,
+   "left": 1214.6,
+   "left_pct": 35,
    "launched": "Nov 6, 2026",
    "category": "Current Events, News \\& Politics",
    "payouts": [
@@ -692,8 +693,8 @@
    "rate": "$2.50 per 1,000 views",
    "platforms": "TikTok, YouTube, Instagram",
    "budget": 3218.77,
-   "left": 742.01,
-   "left_pct": 23,
+   "left": 484.14,
+   "left_pct": 15,
    "launched": "Jun 29, 2026",
    "category": "Entertainment",
    "payouts": [
@@ -712,7 +713,7 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 3000.0,
-   "left": 1555.99,
+   "left": 1555.97,
    "left_pct": 52,
    "launched": "Dec 15, 2026",
    "category": "Sports",
@@ -732,8 +733,8 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "TikTok",
    "budget": 3000.0,
-   "left": 1169.13,
-   "left_pct": 39,
+   "left": 1058.22,
+   "left_pct": 35,
    "launched": "Sep 8, 2026",
    "category": "Entertainment",
    "payouts": [
@@ -750,7 +751,7 @@
    "rate": "$0.75 per 1,000 views",
    "platforms": "Instagram, TikTok",
    "budget": 3000.0,
-   "left": 1946.08,
+   "left": 1944.84,
    "left_pct": 65,
    "launched": "Aug 21, 2026",
    "category": "Coaching \\& Consulting, Business",
@@ -769,8 +770,8 @@
    "rate": "$0.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 3000.0,
-   "left": 652.62,
-   "left_pct": 22,
+   "left": 627.43,
+   "left_pct": 21,
    "launched": "Nov 13, 2026",
    "category": "iOS App, Apps, Technology",
    "payouts": [
@@ -789,7 +790,7 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 2822.0,
-   "left": 290.94,
+   "left": 278.25,
    "left_pct": 10,
    "launched": "Sep 15, 2026",
    "category": "Health \\& Wellness",
@@ -809,7 +810,7 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 2500.0,
-   "left": 519.2,
+   "left": 519.15,
    "left_pct": 21,
    "launched": "Oct 6, 2026",
    "category": "Podcasts, Entertainment",
@@ -829,7 +830,7 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "TikTok",
    "budget": 2000.0,
-   "left": 827.92,
+   "left": 827.47,
    "left_pct": 41,
    "launched": "Nov 3, 2026",
    "category": "Technology",
@@ -847,14 +848,14 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "TikTok",
    "budget": 2000.0,
-   "left": 338.26,
-   "left_pct": 17,
+   "left": 255.97,
+   "left_pct": 13,
    "launched": "Oct 24, 2026",
    "category": "Sports",
    "payouts": [
     "TikTok: $2.00 per 1,000 views; min payout $2.00; max payout $200.00"
    ],
-   "brief": "Amino Club Adam Saleh x Amino Club Clipping Campaign Earn from creating and posting content featuring Adam Saleh and Amino Club. Adam Saleh was sponsored by Amino Club for his fight vs Licence on Unhinged Promotions. Adam repped Amino Club at the press conference and on fight night. We are paying creators for clips featuring Amino Club."
+   "brief": null
   },
   {
    "id": "63d6a48f-54de-4e75-84f9-eca6ef13023b",
@@ -865,8 +866,8 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 2000.0,
-   "left": 570.88,
-   "left_pct": 29,
+   "left": 564.29,
+   "left_pct": 28,
    "launched": "Nov 17, 2026",
    "category": "Business",
    "payouts": [
@@ -885,7 +886,7 @@
    "rate": "$1.00–$1.50 per 1,000 views; varies by platform",
    "platforms": "TikTok, Instagram",
    "budget": 2000.0,
-   "left": 501.14,
+   "left": 499.69,
    "left_pct": 25,
    "launched": "Jun 29, 2026",
    "category": "Lifestyle",
@@ -904,7 +905,7 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "Instagram, YouTube, TikTok",
    "budget": 1949.6,
-   "left": 689.0,
+   "left": 680.67,
    "left_pct": 35,
    "launched": "Dec 10, 2026",
    "category": "Interview Podcast, Entertainment, Podcasts",
@@ -924,8 +925,8 @@
    "rate": "$0.50–$1.00 per 1,000 views; varies by platform",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 2000.0,
-   "left": 1043.71,
-   "left_pct": 52,
+   "left": 588.47,
+   "left_pct": 29,
    "launched": "Dec 13, 2026",
    "category": "Roblox, Gaming",
    "payouts": [
@@ -936,26 +937,6 @@
    "brief": "ClipMatrix PromptBlox AI (Roblox) PromptBlox AI is a browser-based, no-code AI game builder that generates playable Roblox games from text prompts. It uses a multi-agent AI pipeline to write scripts, build 3D maps, and assemble game mechanics without requiring coding skills or Roblox Studio."
   },
   {
-   "id": "f27fd3d6-2eff-4d11-8cfa-2fa31a64cd3d",
-   "url": "https://contentrewards.com/c/campaigns/f27fd3d6-2eff-4d11-8cfa-2fa31a64cd3d",
-   "name": "NYE - Event Clips Clipping [8590]",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "Up to $1.00 per 1,000 views; varies by audience country",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 2000.0,
-   "left": 588.23,
-   "left_pct": 29,
-   "launched": "Dec 10, 2026",
-   "category": "Entertainment",
-   "payouts": [
-    "TikTok: rate varies by audience country; min payout $1.00; max payout $100.00",
-    "Instagram: rate varies by audience country; min payout $1.00; max payout $100.00",
-    "YouTube: rate varies by audience country; min payout $1.00; max payout $100.00"
-   ],
-   "brief": "Sound Network NYE - Event Clips Clipping [8590] Post clips from the official Countdown NYE content folder. The clips are already edited and ready to post. Post to TikTok, Instagram Reels, and YouTube Shorts."
-  },
-  {
    "id": "485fd01a-6710-4cce-a0e7-723de8990827",
    "url": "https://contentrewards.com/c/campaigns/485fd01a-6710-4cce-a0e7-723de8990827",
    "name": "Clip The Other Side of Hard with Ken Rideout",
@@ -964,8 +945,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 2000.0,
-   "left": 512.84,
-   "left_pct": 26,
+   "left": 360.77,
+   "left_pct": 18,
    "launched": "Nov 14, 2026",
    "category": "Interview Podcast, Entertainment, Podcasts",
    "payouts": [
@@ -973,7 +954,7 @@
     "Instagram: $1.00 per 1,000 views; min payout $10.00; max payout $100.00",
     "YouTube: $1.00 per 1,000 views; min payout $10.00; max payout $100.00"
    ],
-   "brief": "RIDEOUT Clip The Other Side of Hard with Ken Rideout New: Trent Dilfer and Todd Chrisley. Clip Dustin Poirier and Missy Franklin first, they perform best. 9 episodes: Dustin Poirier, Missy Franklin, Trent Dilfer, Todd Chrisley, Shawn Johnson East, Chris Herren, Greg Kelley, Rich Roll, Casey Neistat. $1 per 1,000 views, $10 to $100 per clip."
+   "brief": "RIDEOUT Clip The Other Side of Hard with Ken Rideout New: Mike Posner on Barstool and Dave Portnoy (2:26:42). Keep clipping Dustin Poirier, Missy Franklin, Todd Chrisley and Trent Dilfer. 10 episodes: also Shawn Johnson East, Chris Herren, Greg Kelley, Rich Roll, Casey Neistat. $1 per 1,000 views, $10 to $100 per clip."
   },
   {
    "id": "1ac16fd4-1149-4f53-8960-3c4d693e3221",
@@ -984,8 +965,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "YouTube, TikTok",
    "budget": 2000.0,
-   "left": 760.07,
-   "left_pct": 38,
+   "left": 738.02,
+   "left_pct": 37,
    "launched": "Oct 21, 2026",
    "category": "Technology",
    "payouts": [
@@ -1003,7 +984,7 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "YouTube",
    "budget": 2000.0,
-   "left": 361.35,
+   "left": 361.08,
    "left_pct": 18,
    "launched": "Jun 4, 2026",
    "category": "Gaming",
@@ -1021,7 +1002,7 @@
    "rate": "$0.50 per 1,000 views",
    "platforms": "TikTok",
    "budget": 1500.0,
-   "left": 289.94,
+   "left": 285.49,
    "left_pct": 19,
    "launched": "Nov 13, 2026",
    "category": "Music",
@@ -1039,8 +1020,8 @@
    "rate": "$0.40–$2.00 per 1,000 views; varies by platform",
    "platforms": "YouTube, TikTok, Instagram, X, Facebook",
    "budget": 1000.0,
-   "left": 605.53,
-   "left_pct": 61,
+   "left": 531.46,
+   "left_pct": 53,
    "launched": "Aug 5, 2026",
    "category": "Lifestyle",
    "payouts": [
@@ -1060,8 +1041,8 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "YouTube, Instagram, TikTok",
    "budget": 1000.0,
-   "left": 504.86,
-   "left_pct": 50,
+   "left": 471.91,
+   "left_pct": 47,
    "launched": "Dec 14, 2026",
    "category": "Podcasts, Entertainment",
    "payouts": [
@@ -1080,8 +1061,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 1000.0,
-   "left": 494.63,
-   "left_pct": 49,
+   "left": 450.72,
+   "left_pct": 45,
    "launched": "Dec 4, 2026",
    "category": "Music",
    "payouts": [
@@ -1091,24 +1072,24 @@
    "brief": "Dance Advisor KSHMR ft. Sarah Herz – My Baby's Gone | Clipping KSHMR ft. Sarah Herz – My Baby’s Gone | CLIPPING CAMPAIGN | NO BOTTING Artist: KSHMR ft. Sarah Herz – My Baby’s Gone Focus: HEARTBREAK + “THEY’RE GONE” EDITS — FOOTBALL FAREWELLS, GTA 6 ROMANCE, DATING-SHOW BREAKUPS, CRYING-IN-THE-CLUB ENERGY Platforms: TikTok + Instagram Reels"
   },
   {
-   "id": "cef221f8-63ce-46b6-b27b-e4145d110b62",
-   "url": "https://contentrewards.com/c/campaigns/cef221f8-63ce-46b6-b27b-e4145d110b62",
-   "name": "J.D. Greear X Oceans.com",
-   "status": "Not accepting clips",
+   "id": "efcdffcc-d036-4553-97eb-b85f5adb5b84",
+   "url": "https://contentrewards.com/c/campaigns/efcdffcc-d036-4553-97eb-b85f5adb5b84",
+   "name": "MISFITZ Clipping | $1,000 Budget",
+   "status": "Accepting clips",
    "model": "Pay per 1,000 views",
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 1000.0,
-   "left": 243.73,
-   "left_pct": 24,
-   "launched": "Nov 5, 2026",
-   "category": "Christian, Faith \\& Spirituality",
+   "left": 957.68,
+   "left_pct": 96,
+   "launched": "Oct 20, 2026",
+   "category": "Gaming",
    "payouts": [
-    "TikTok: $1.00 per 1,000 views; min payout $3.00; max payout $10.00",
-    "Instagram: $1.00 per 1,000 views; min payout $3.00; max payout $10.00",
-    "YouTube: $1.00 per 1,000 views; min payout $3.00; max payout $10.00"
+    "TikTok: $1.00 per 1,000 views; min payout $1.50; max payout $150.00",
+    "Instagram: $1.00 per 1,000 views; min payout $1.50; max payout $150.00",
+    "YouTube: $1.00 per 1,000 views; min payout $1.50; max payout $150.00"
    ],
-   "brief": null
+   "brief": "Clipping Collective MISFITZ Clipping | $1,000 Budget Get paid $1.00 per 1,000 views to clip MISFITZ, a free mobile extraction shooter. 1) Download footage from the link below. 2) Make your own edit. 3) Post it on TikTok, Reels or Shorts. 4) Submit your post link here. Clips pay from 1,500 views, up to $150 each. New pages welcome."
   },
   {
    "id": "1a4c73b9-2a34-4231-93f0-0c2385047c24",
@@ -1119,8 +1100,8 @@
    "rate": "$0.50 per 1,000 views",
    "platforms": "TikTok",
    "budget": 1000.0,
-   "left": 116.39,
-   "left_pct": 12,
+   "left": 108.77,
+   "left_pct": 11,
    "launched": "Nov 30, 2026",
    "category": "New Release, Music",
    "payouts": [
@@ -1177,7 +1158,7 @@
    "rate": "$0.25 per 1,000 views",
    "platforms": "TikTok",
    "budget": 1000.0,
-   "left": 372.16,
+   "left": 366.26,
    "left_pct": 37,
    "launched": "Oct 1, 2026",
    "category": "Music",
@@ -1185,6 +1166,27 @@
     "TikTok: $0.25 per 1,000 views; min payout $1.00; max payout $100.00"
    ],
    "brief": "Zak Azoury CIRCE by Zak Azoury — Anime / TV Edits Edits for the song \"Circe\" by Zak Azoury Looking for: Anime Edits TV Edits Kdrama Edits The vibe of this sound is chill and beautiful, edits will perform best if they fit the lyrics and vibe of the song. Show more Not accepting clips"
+  },
+  {
+   "id": "89828341-736e-4de1-b295-98b11b918617",
+   "url": "https://contentrewards.com/c/campaigns/89828341-736e-4de1-b295-98b11b918617",
+   "name": "Oxillery Clips",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$0.20 per 1,000 views",
+   "platforms": "Instagram, YouTube, TikTok, X",
+   "budget": 1000.0,
+   "left": 766.63,
+   "left_pct": 77,
+   "launched": "Nov 26, 2026",
+   "category": "Entertainment",
+   "payouts": [
+    "Instagram: $0.20 per 1,000 views; min payout $1.00; max payout $100.00",
+    "YouTube: $0.20 per 1,000 views; min payout $1.00; max payout $100.00",
+    "TikTok: $0.20 per 1,000 views; min payout $1.00; max payout $100.00",
+    "X: $0.20 per 1,000 views; min payout $1.00; max payout $100.00"
+   ],
+   "brief": "meow Oxillery Clips Clip funny, viral moments from Oxillery's Twitch streams and videos. $0.20 per 1K approved views, 5K view minimum per clip. Post on TikTok, IG Reels or YT Shorts, tag @oxillery and tell viewers to follow her. Read the full guidelines (google doc) before posting."
   },
   {
    "id": "ba257cd1-07f2-4688-8e24-ca9989c7f14d",
@@ -1195,7 +1197,7 @@
    "rate": "$0.20 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 1000.0,
-   "left": 458.99,
+   "left": 458.67,
    "left_pct": 46,
    "launched": "Nov 11, 2026",
    "category": "Music",
@@ -1204,6 +1206,22 @@
     "Instagram: $0.20 per 1,000 views; min payout $5.00; max payout $10.00"
    ],
    "brief": "Naarly's Music Promo EVERYTHING $0.2 CPM ALLOWED Doing a Instagram / TikTok UGC CLIPPING Campaign!"
+  },
+  {
+   "id": "4d2c7463-840f-4630-9dd7-5b1f9ad96723",
+   "url": "https://contentrewards.com/c/campaigns/4d2c7463-840f-4630-9dd7-5b1f9ad96723",
+   "name": "CT · COLORBLIND (AudioTree 2026)",
+   "status": "Accepting clips",
+   "model": "Prize pool",
+   "rate": null,
+   "platforms": "Instagram, TikTok, YouTube",
+   "budget": null,
+   "left": null,
+   "left_pct": null,
+   "launched": "Dec 2, 2026",
+   "category": "Music",
+   "payouts": [],
+   "brief": "Cupid Theory CT · COLORBLIND (AudioTree 2026) Colorblind has launched a live performance video with Audiotree. We would like to launch UGC clips of the performance to showcase high-talent performance moments throughout the session."
   },
   {
    "id": "bb11120c-865b-4d12-911f-aec4e701767c",
@@ -1225,26 +1243,6 @@
    "brief": "G2G Clippers G2G Channel Clipping Campaign We are looking for experienced, creative video editors to join the G2G Channel team! Help us transform our best live stream moments, highlights, and reactions into engaging, high-performing short clips. What We're Looking For: Proven experience in video editing and clipping stream highlights. A strong eye for pacing, storytelling, and viral-ready content. Familiarity with our content, community, and dynamic live stream style"
   },
   {
-   "id": "efcdffcc-d036-4553-97eb-b85f5adb5b84",
-   "url": "https://contentrewards.com/c/campaigns/efcdffcc-d036-4553-97eb-b85f5adb5b84",
-   "name": "MISFITZ Clipping | $1,000 Budget",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 1000.0,
-   "left": 960.89,
-   "left_pct": 96,
-   "launched": "Oct 20, 2026",
-   "category": "Gaming",
-   "payouts": [
-    "TikTok: $1.00 per 1,000 views; min payout $1.50; max payout $150.00",
-    "Instagram: $1.00 per 1,000 views; min payout $1.50; max payout $150.00",
-    "YouTube: $1.00 per 1,000 views; min payout $1.50; max payout $150.00"
-   ],
-   "brief": "Clipping Collective MISFITZ Clipping | $1,000 Budget Get paid $1.00 per 1,000 views to clip MISFITZ, a free mobile extraction shooter. 1) Download footage from the link below. 2) Make your own edit. 3) Post it on TikTok, Reels or Shorts. 4) Submit your post link here. Clips pay from 1,500 views, up to $150 each. New pages welcome."
-  },
-  {
    "id": "b237ddaf-6320-48da-b7d7-a8d8791eb30e",
    "url": "https://contentrewards.com/c/campaigns/b237ddaf-6320-48da-b7d7-a8d8791eb30e",
    "name": "Clips do Digui",
@@ -1253,7 +1251,7 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 2000.0,
-   "left": 265.05,
+   "left": 264.94,
    "left_pct": 13,
    "launched": "Oct 15, 2026",
    "category": "Trading, Finance",
@@ -1265,22 +1263,6 @@
    "brief": null
   },
   {
-   "id": "4d2c7463-840f-4630-9dd7-5b1f9ad96723",
-   "url": "https://contentrewards.com/c/campaigns/4d2c7463-840f-4630-9dd7-5b1f9ad96723",
-   "name": "CT · COLORBLIND (AudioTree 2026)",
-   "status": "Accepting clips",
-   "model": "Prize pool",
-   "rate": null,
-   "platforms": "Instagram, TikTok, YouTube",
-   "budget": null,
-   "left": null,
-   "left_pct": null,
-   "launched": "Dec 2, 2026",
-   "category": "Music",
-   "payouts": [],
-   "brief": "Cupid Theory CT · COLORBLIND (AudioTree 2026) Colorblind has launched a live performance video with Audiotree. We would like to launch UGC clips of the performance to showcase high-talent performance moments throughout the session."
-  },
-  {
    "id": "25533ec6-2d77-471d-9c90-7e095b522e66",
    "url": "https://contentrewards.com/c/campaigns/25533ec6-2d77-471d-9c90-7e095b522e66",
    "name": "Clippe Bryan",
@@ -1289,7 +1271,7 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 2862.0,
-   "left": 758.1,
+   "left": 748.22,
    "left_pct": 26,
    "launched": "Oct 31, 2026",
    "category": "Business",
@@ -1327,7 +1309,7 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 1080.0,
-   "left": 717.79,
+   "left": 717.69,
    "left_pct": 66,
    "launched": "Nov 12, 2026",
    "category": "Business",
@@ -1347,7 +1329,7 @@
    "rate": "$0.50–$2.00 per 1,000 views; varies by platform",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 1000.0,
-   "left": 492.5,
+   "left": 492.02,
    "left_pct": 49,
    "launched": "Oct 21, 2026",
    "category": "Fortnite, Gaming",
@@ -1367,7 +1349,7 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "Instagram, TikTok",
    "budget": 4000.0,
-   "left": 159.69,
+   "left": 159.02,
    "left_pct": 4,
    "launched": "Oct 1, 2026",
    "category": "Lifestyle",
@@ -1378,6 +1360,24 @@
    "brief": null
   },
   {
+   "id": "c78dfc62-45dc-45cd-896c-75b63a4f674c",
+   "url": "https://contentrewards.com/c/campaigns/c78dfc62-45dc-45cd-896c-75b63a4f674c",
+   "name": "Joey x Streetbike Tommy Jet Ski Backflip",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$2.00 per 1,000 views",
+   "platforms": "Instagram",
+   "budget": 2500.0,
+   "left": 1449.93,
+   "left_pct": 58,
+   "launched": "Nov 18, 2026",
+   "category": "Entertainment",
+   "payouts": [
+    "Instagram: $2.00 per 1,000 views; min payout $1.00; max payout $100.00"
+   ],
+   "brief": "meetjoey Joey x Streetbike Tommy Jet Ski Backflip Create and share your best clips from Streetbike Tommy’s YouTube video. Use the provided footage, include the approved Joey logo with its warning label, and tag both Joey and Streetbike Tommy. Authentic organic views only. See campaign requirements for full details."
+  },
+  {
    "id": "d0db699f-c8a5-4105-9f5f-5e34e589abf8",
    "url": "https://contentrewards.com/c/campaigns/d0db699f-c8a5-4105-9f5f-5e34e589abf8",
    "name": "Yass Ouzzif Clipping",
@@ -1386,7 +1386,7 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 1000.0,
-   "left": 177.23,
+   "left": 177.14,
    "left_pct": 18,
    "launched": "Oct 10, 2026",
    "category": "Entertainment",
@@ -1427,8 +1427,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "YouTube, TikTok, Instagram, X",
    "budget": 110065.95,
-   "left": 75881.08,
-   "left_pct": 69,
+   "left": 75258.28,
+   "left_pct": 68,
    "launched": "Jul 18, 2026",
    "category": "Business",
    "payouts": [
@@ -1440,62 +1440,24 @@
    "brief": "Clip Farm Boxabl Official Clipping Clip the best moments from BOXABL's approved footage, including factory tours, home walkthroughs, product demos and celebrity collaborations. Make BOXABL the star of every clip. New content is available in the brief, UGC is allowed, and Kanye West footage is strictly prohibited."
   },
   {
-   "id": "c78dfc62-45dc-45cd-896c-75b63a4f674c",
-   "url": "https://contentrewards.com/c/campaigns/c78dfc62-45dc-45cd-896c-75b63a4f674c",
-   "name": "Joey x Streetbike Tommy Jet Ski Backflip",
+   "id": "2ee5b0a2-e10c-4c94-af25-44f3e90941c0",
+   "url": "https://contentrewards.com/c/campaigns/2ee5b0a2-e10c-4c94-af25-44f3e90941c0",
+   "name": "Julia & Raph - Lifestyle Campaign",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
-   "rate": "$2.00 per 1,000 views",
-   "platforms": "Instagram",
-   "budget": 2500.0,
-   "left": 1468.08,
-   "left_pct": 59,
-   "launched": "Nov 18, 2026",
-   "category": "Entertainment",
+   "rate": "$0.30–$0.80 per 1,000 views; varies by platform",
+   "platforms": "Instagram, YouTube, Facebook, TikTok",
+   "budget": 5000.0,
+   "left": 1893.73,
+   "left_pct": 38,
+   "launched": "Nov 22, 2026",
+   "category": "Personal Brand",
    "payouts": [
-    "Instagram: $2.00 per 1,000 views; min payout $1.00; max payout $100.00"
+    "Instagram: $0.80 per 1,000 views; min payout $5.00; max payout $200.00",
+    "YouTube: $0.50 per 1,000 views; min payout $5.00; max payout $200.00",
+    "TikTok: $0.30 per 1,000 views; min payout $4.00; max payout $150.00"
    ],
-   "brief": "meetjoey Joey x Streetbike Tommy Jet Ski Backflip Create and share your best clips from Streetbike Tommy’s YouTube video. Use the provided footage, include the approved Joey logo with its warning label, and tag both Joey and Streetbike Tommy. Authentic organic views only. See campaign requirements for full details."
-  },
-  {
-   "id": "9f4f7819-8e57-486e-8d69-f86f90a41038",
-   "url": "https://contentrewards.com/c/campaigns/9f4f7819-8e57-486e-8d69-f86f90a41038",
-   "name": "Street Interviews: Clip the Wildest Answers",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.50 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube, Facebook",
-   "budget": 1000.0,
-   "left": 481.36,
-   "left_pct": 48,
-   "launched": "Dec 29, 2026",
-   "category": "Entertainment",
-   "payouts": [
-    "TikTok: $1.50 per 1,000 views; min payout $4.50; max payout $100.00",
-    "Instagram: $1.50 per 1,000 views; min payout $4.50; max payout $100.00",
-    "YouTube: $1.50 per 1,000 views; min payout $4.50; max payout $100.00"
-   ],
-   "brief": "BurnJK Street Interviews: Clip the Wildest Answers Clip the funniest, wildest answers from my street interviews, including a shoutout & interview with @jasonscoop / @donaldtrumpimpersonator_. Paid per 1,000 views on TikTok, Reels and Shorts. New footage every 2-3 weeks."
-  },
-  {
-   "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
-   "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
-   "name": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 10000.0,
-   "left": 7980.89,
-   "left_pct": 80,
-   "launched": "Dec 24, 2026",
-   "category": "Gaming",
-   "payouts": [
-    "TikTok: $1.00 per 1,000 views; min payout $1.50; max payout $200.00",
-    "Instagram: $1.00 per 1,000 views; min payout $1.50; max payout $200.00",
-    "YouTube: $1.00 per 1,000 views; min payout $1.50; max payout $200.00"
-   ],
-   "brief": "ClipHaus COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball Create entertaining League of Legends clips featuring Coinbase’s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits."
+   "brief": "Julia & Raph Clipping Julia & Raph - Lifestyle Campaign Lifestyle, cool/aura, edits, quotes, showing Julia's and Raph's lifestyle & achievements. Join our whop to read the Full Guidelines"
   },
   {
    "id": "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4",
@@ -1518,24 +1480,25 @@
    "brief": "Arz Urus Clipping Arz Urus Clipping Campaign ¡Bienvenido a la campaña oficial de ARZ Urus! 🚀 Buscamos clippers que saquen los mejores momentos de su contenido y los conviertan en clips virales para TikTok, Instagram y YouTube Shorts. Cuantas más visualizaciones consigas, más ganas."
   },
   {
-   "id": "2ee5b0a2-e10c-4c94-af25-44f3e90941c0",
-   "url": "https://contentrewards.com/c/campaigns/2ee5b0a2-e10c-4c94-af25-44f3e90941c0",
-   "name": "Julia & Raph - Lifestyle Campaign",
+   "id": "f460c271-fa15-4af4-8de3-4b13c448747d",
+   "url": "https://contentrewards.com/c/campaigns/f460c271-fa15-4af4-8de3-4b13c448747d",
+   "name": "Skel100x clips",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
-   "rate": "$0.30–$0.80 per 1,000 views; varies by platform",
-   "platforms": "Instagram, YouTube, Facebook, TikTok",
-   "budget": 5000.0,
-   "left": 2234.54,
-   "left_pct": 45,
-   "launched": "Nov 22, 2026",
-   "category": "Personal Brand",
+   "rate": "$2.50 per 1,000 views",
+   "platforms": "Instagram, YouTube, X, TikTok",
+   "budget": 7000.0,
+   "left": 2371.43,
+   "left_pct": 34,
+   "launched": "Oct 16, 2026",
+   "category": "Lifestyle",
    "payouts": [
-    "Instagram: $0.80 per 1,000 views; min payout $5.00; max payout $200.00",
-    "YouTube: $0.50 per 1,000 views; min payout $5.00; max payout $200.00",
-    "TikTok: $0.30 per 1,000 views; min payout $4.00; max payout $150.00"
+    "Instagram: $2.50 per 1,000 views; min payout $10.00; max payout $250.00",
+    "YouTube: $2.50 per 1,000 views; min payout $10.00; max payout $250.00",
+    "X: $2.50 per 1,000 views; min payout $10.00; max payout $250.00",
+    "TikTok: $2.50 per 1,000 views; min payout $10.00; max payout $250.00"
    ],
-   "brief": "Julia & Raph Clipping Julia & Raph - Lifestyle Campaign Lifestyle, cool/aura, edits, quotes, showing Julia's and Raph's lifestyle & achievements. Join our whop to read the Full Guidelines"
+   "brief": "HIT Skel100x clips Use a strong hook in the first 1 second Clip SKEL100X content into fast-paced short-form videos Focus on luxury lifestyle, supercars, jets, business, tech, crypto Make the edit feel viral, clean and high energy Use captions on screen throughout the video - tag @skel100x on ig, @skel on X"
   },
   {
    "id": "8e776e0c-9225-4ec0-8dce-2beba746435b",
@@ -1546,7 +1509,7 @@
    "rate": "$0.60–$1.00 per 1,000 views; varies by platform",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 1000.0,
-   "left": 362.25,
+   "left": 361.6,
    "left_pct": 36,
    "launched": "Oct 12, 2026",
    "category": "Personal Brand",
@@ -1558,6 +1521,24 @@
    "brief": "TMS Clipping 🇪🇸 @matiasmatti campaign #1 Nuevo creador de contenido que va a hacer clipping. Se llama Matías Matti (@matiasmattii), trader e inversor afincado en Dubái. El contenido irá sobre los vídeo que ha sacado en YouTube: contenido motivación"
   },
   {
+   "id": "20c83b6d-cc54-47a2-83e5-91befe9552f2",
+   "url": "https://contentrewards.com/c/campaigns/20c83b6d-cc54-47a2-83e5-91befe9552f2",
+   "name": "TREAM × KATI K – LIEDER | ARD-Weihnachtssingen",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.50 per 1,000 views",
+   "platforms": "TikTok",
+   "budget": 2400.0,
+   "left": 2085.43,
+   "left_pct": 87,
+   "launched": "Dec 27, 2026",
+   "category": "Music",
+   "payouts": [
+    "TikTok: $1.50 per 1,000 views; min payout $10.00; max payout $75.00"
+   ],
+   "brief": "Tream GmbH TREAM × KATI K – LIEDER | ARD-Weihnachtssingen Post a TikTok clip of “LIEDER” by TREAM × KATI K between December 27 and 31, 2026. Which moment from the ARD Weihnachtssingen sticks with you? A glance between the two or the entire stadium during the chorus? Use only approved footage with the original live audio."
+  },
+  {
    "id": "18a8213e-7e3f-4d13-a532-2cead64c2ebd",
    "url": "https://contentrewards.com/c/campaigns/18a8213e-7e3f-4d13-a532-2cead64c2ebd",
    "name": "Skin.Club CS2 Clipping",
@@ -1566,8 +1547,8 @@
    "rate": "$0.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 3500.0,
-   "left": 3323.54,
-   "left_pct": 95,
+   "left": 3304.82,
+   "left_pct": 94,
    "launched": "Dec 24, 2026",
    "category": "Gaming",
    "payouts": [
@@ -1578,24 +1559,45 @@
    "brief": "ClipLaunch Skin.Club CS2 Clipping Clip funny moments, insane plays, streamer reactions and relatable Counter-Strike 2 memes for Skin.Club! Create entertaining content that reaches adult CS2 fans, grows brand awareness and introduces new users to Skin.Club."
   },
   {
-   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "name": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
+   "id": "a849c31f-e39d-449b-898a-4b9aa0f5fed4",
+   "url": "https://contentrewards.com/c/campaigns/a849c31f-e39d-449b-898a-4b9aa0f5fed4",
+   "name": "Elliot $1,000 Clipping Campaign",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
-   "rate": "Up to $2.00 per 1,000 views; varies by audience country",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 22000.0,
-   "left": 8440.43,
-   "left_pct": 38,
-   "launched": "Dec 18, 2026",
-   "category": "Entertainment",
+   "rate": "$0.50–$1.00 per 1,000 views; varies by platform",
+   "platforms": "TikTok, YouTube, Instagram, X",
+   "budget": 1000.0,
+   "left": 786.56,
+   "left_pct": 79,
+   "launched": "Dec 15, 2026",
+   "category": "Gaming",
    "payouts": [
-    "TikTok: rate varies by audience country; min payout $2.00; max payout $700.00",
-    "Instagram: rate varies by audience country; min payout $1.50; max payout $700.00",
-    "YouTube: rate varies by audience country; min payout $2.00; max payout $700.00"
+    "TikTok: $1.00 per 1,000 views; min payout $5.00; max payout $50.00",
+    "YouTube: $0.75 per 1,000 views; min payout $5.00; max payout $50.00",
+    "Instagram: $1.00 per 1,000 views; min payout $5.00; max payout $50.00",
+    "X: $0.50 per 1,000 views; min payout $2.50; max payout $25.00"
    ],
-   "brief": "Clipping Culture SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo. Combat, cinematics, exploration, and side content are all good to clip. Post to TikTok, Instagram Reels, or YouTube Shorts."
+   "brief": "Bloxi Studios Elliot $1,000 Clipping Campaign Clip Elliot's \"1 Pro vs 9 Hunters\" video!"
+  },
+  {
+   "id": "b10e2698-1f7d-4f10-86c3-582e177d2c9d",
+   "url": "https://contentrewards.com/c/campaigns/b10e2698-1f7d-4f10-86c3-582e177d2c9d",
+   "name": "Dr. Mike Mew | Official Clipping Campaign",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.50 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube",
+   "budget": 5000.0,
+   "left": 411.48,
+   "left_pct": 8,
+   "launched": "Nov 2, 2026",
+   "category": "Health \\& Wellness",
+   "payouts": [
+    "TikTok: $1.50 per 1,000 views; min payout $5.00; max payout $1,000.00",
+    "Instagram: $1.50 per 1,000 views; min payout $5.00; max payout $1,000.00",
+    "YouTube: $1.50 per 1,000 views; min payout $5.00; max payout $1,000.00"
+   ],
+   "brief": "MIKE MEW Dr. Mike Mew | Official Clipping Campaign Get paid to create and post viral clips from Mike Mew's videos, podcasts, and interviews. Turn his insights on mewing, facial development, jawlines, and looksmaxxing into engaging TikToks, Reels, and Shorts. Earn based on verified views. Follow campaign guidelines. Mike Mew pioneered \"mewing\"."
   },
   {
    "id": "ec435568-738a-4aeb-85af-cc4ef281d29d",
@@ -1627,8 +1629,8 @@
    "rate": "$3.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 5000.0,
-   "left": 3022.55,
-   "left_pct": 60,
+   "left": 2751.25,
+   "left_pct": 55,
    "launched": "Oct 30, 2026",
    "category": "Business",
    "payouts": [
@@ -1657,6 +1659,44 @@
    "brief": null
   },
   {
+   "id": "e1afc70e-3809-49dd-99fa-1897c3853f78",
+   "url": "https://contentrewards.com/c/campaigns/e1afc70e-3809-49dd-99fa-1897c3853f78",
+   "name": "Pozea: we make the slideshows. You get paid.",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.00 per 1,000 views",
+   "platforms": "TikTok",
+   "budget": 1000.0,
+   "left": 489.49,
+   "left_pct": 49,
+   "launched": "Dec 11, 2026",
+   "category": "Technology",
+   "payouts": [
+    "TikTok: $1.00 per 1,000 views; min payout $1.00; max payout $150.00"
+   ],
+   "brief": "Pozea Pozea: we make the slideshows. You get paid. Earn from TikTok, literally anywhere. We send you finished slideshows in a format that has passed 1M views on more than 50 of our posts these last 2 months. You warm up an account and press post."
+  },
+  {
+   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+   "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+   "name": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "Up to $2.00 per 1,000 views; varies by audience country",
+   "platforms": "TikTok, Instagram, YouTube",
+   "budget": 22000.0,
+   "left": 9675.82,
+   "left_pct": 44,
+   "launched": "Dec 18, 2026",
+   "category": "Entertainment",
+   "payouts": [
+    "TikTok: rate varies by audience country; min payout $2.00; max payout $700.00",
+    "Instagram: rate varies by audience country; min payout $1.50; max payout $700.00",
+    "YouTube: rate varies by audience country; min payout $2.00; max payout $700.00"
+   ],
+   "brief": "Clipping Culture SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo. Combat, cinematics, exploration, and side content are all good to clip. Post to TikTok, Instagram Reels, or YouTube Shorts."
+  },
+  {
    "id": "7ea48b1f-51f6-485c-86ce-665fe92a4125",
    "url": "https://contentrewards.com/c/campaigns/7ea48b1f-51f6-485c-86ce-665fe92a4125",
    "name": "Scott Leonard YouTube",
@@ -1665,8 +1705,8 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube, Facebook",
    "budget": 1000.0,
-   "left": 718.72,
-   "left_pct": 72,
+   "left": 656.34,
+   "left_pct": 66,
    "launched": "Dec 27, 2026",
    "category": "Personal Brand",
    "payouts": [
@@ -1693,42 +1733,63 @@
    "brief": "Reach $30,000 CORE Pool Campaign Get paid to clip the best/funniest moments from CORE content! ⬇️ https://x.com/thecoreboys https://www.instagram.com/createownruneverything https://www.tiktok.com/@core https://www.youtube.com/@createownruneverything"
   },
   {
+   "id": "16372325-26c7-4171-876b-d345899673f1",
+   "url": "https://contentrewards.com/c/campaigns/16372325-26c7-4171-876b-d345899673f1",
+   "name": "16MB Games - Terra Campaign",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.00 per 1,000 views",
+   "platforms": "Instagram, YouTube",
+   "budget": 1000.0,
+   "left": 697.58,
+   "left_pct": 70,
+   "launched": "Dec 24, 2026",
+   "category": "Gaming",
+   "payouts": [
+    "Instagram: $1.00 per 1,000 views; min payout $3.00; max payout $75.00",
+    "YouTube: $1.00 per 1,000 views; min payout $3.00; max payout $75.00"
+   ],
+   "brief": "16MB Games 16MB Games - Terra Campaign Start with a tiny needle and destroy an entire city! Upgrade your tools, unlock explosives and deploy demolition machines in Demolition Earth. Create engaging gameplay clips and show the world this incredible free browser game. No downloads required. Play now at 16MBgames.com!"
+  },
+  {
+   "id": "027f8e38-8b9e-467a-967f-83aba816ce89",
+   "url": "https://contentrewards.com/c/campaigns/027f8e38-8b9e-467a-967f-83aba816ce89",
+   "name": "Xizzxy Clips",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$0.10 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube, X",
+   "budget": 1000.0,
+   "left": 539.24,
+   "left_pct": 54,
+   "launched": "Dec 29, 2026",
+   "category": "Entertainment",
+   "payouts": [
+    "TikTok: $0.10 per 1,000 views; min payout $1.00; max payout $100.00",
+    "Instagram: $0.10 per 1,000 views; min payout $1.00; max payout $100.00",
+    "YouTube: $0.10 per 1,000 views; min payout $1.00; max payout $100.00",
+    "X: $0.10 per 1,000 views; min payout $1.00; max payout $100.00"
+   ],
+   "brief": "meow Xizzxy Clips Make edits of Xizzxy or clip funny, viral moments from her Twitch streams. $0.10 per 1K approved views, 5K view minimum per video. Post on TikTok, IG Reels or YT Shorts, tag @xizzxy and tell viewers to follow her. Read the full guidelines (google doc) before posting."
+  },
+  {
    "id": "b069e7cb-f580-48b5-9a0c-87b9f74678a5",
    "url": "https://contentrewards.com/c/campaigns/b069e7cb-f580-48b5-9a0c-87b9f74678a5",
    "name": "Sad Baby X Nook Nooks Clipping",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
-   "rate": "$1.75 per 1,000 views",
+   "rate": "$1.60 per 1,000 views",
    "platforms": "Instagram, TikTok",
    "budget": 20000.0,
-   "left": 5548.05,
-   "left_pct": 28,
+   "left": 5318.29,
+   "left_pct": 27,
    "launched": "Dec 1, 2026",
    "category": "Entertainment",
    "payouts": [
-    "Instagram: $1.75 per 1,000 views; min payout $1.75; max payout $500.00",
-    "TikTok: $1.75 per 1,000 views; min payout $1.75; max payout $500.00"
+    "Instagram: $1.60 per 1,000 views; min payout $1.60; max payout $500.00",
+    "TikTok: $1.60 per 1,000 views; min payout $1.60; max payout $500.00"
    ],
    "brief": "Clip Influence Sad Baby X Nook Nooks Clipping Get paid $2 per 1,000 verified views to clip for the official Sad Baby x Nook Nooks campaign. Share unboxings, super-rare hunts, collectible displays, tiny Nook Nooks details, and relatable Sad Baby moments. Position both collections as must-have toys."
-  },
-  {
-   "id": "ce16667f-ec16-4269-9fe2-fb81a13debb7",
-   "url": "https://contentrewards.com/c/campaigns/ce16667f-ec16-4269-9fe2-fb81a13debb7",
-   "name": "herCULES – GTA (feat. KSHMR) | GTA 6 CLIPPING",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00 per 1,000 views",
-   "platforms": "TikTok, Instagram",
-   "budget": 1000.0,
-   "left": 565.6,
-   "left_pct": 57,
-   "launched": "Dec 23, 2026",
-   "category": "Music",
-   "payouts": [
-    "TikTok: $1.00 per 1,000 views; min payout $2.00; max payout $100.00",
-    "Instagram: $1.00 per 1,000 views; min payout $2.00; max payout $100.00"
-   ],
-   "brief": "Dance Advisor herCULES – GTA (feat. KSHMR) | GTA 6 CLIPPING The song is called GTA. Make GTA 6 clips with it. Pick a lane from the brief or bring your own idea, put your biggest moment on the drop, and post with the official sound."
   },
   {
    "id": "e8d74b92-038a-4ffa-9c85-d0b6cdbc03b6",
@@ -1751,24 +1812,6 @@
    "brief": null
   },
   {
-   "id": "20c83b6d-cc54-47a2-83e5-91befe9552f2",
-   "url": "https://contentrewards.com/c/campaigns/20c83b6d-cc54-47a2-83e5-91befe9552f2",
-   "name": "TREAM × KATI K – LIEDER | ARD-Weihnachtssingen",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.50 per 1,000 views",
-   "platforms": "TikTok",
-   "budget": 2400.0,
-   "left": 2156.66,
-   "left_pct": 90,
-   "launched": "Dec 27, 2026",
-   "category": "Music",
-   "payouts": [
-    "TikTok: $1.50 per 1,000 views; min payout $10.00; max payout $75.00"
-   ],
-   "brief": "Tream GmbH TREAM × KATI K – LIEDER | ARD-Weihnachtssingen Post a TikTok clip of “LIEDER” by TREAM × KATI K between December 27 and 31, 2026. Which moment from the ARD Weihnachtssingen sticks with you? A glance between the two or the entire stadium during the chorus? Use only approved footage with the original live audio."
-  },
-  {
    "id": "749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
    "url": "https://contentrewards.com/c/campaigns/749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
    "name": "Fanvue Clipping Campaign [VIRAL]",
@@ -1777,7 +1820,7 @@
    "rate": "$1.50 per 1,000 views",
    "platforms": "Instagram, TikTok",
    "budget": 12600.0,
-   "left": 11371.92,
+   "left": 11310.47,
    "left_pct": 90,
    "launched": "Nov 22, 2026",
    "category": "AI Tools, Artificial Intelligence, Technology",
@@ -1786,46 +1829,6 @@
     "TikTok: $1.50 per 1,000 views; min payout $1.50; max payout $200.00"
    ],
    "brief": "Bounty Fanvue Clipping Campaign [VIRAL] Make short videos and slideshows about making money with AI girls, and show people they can create their own on creatorinseconds.com, Fanvue's free AI creator builder. 7 proven formats, no filming needed. TikTok + IG, $1.50 per 1K views, up to $200 per post. Read the Notion before posting."
-  },
-  {
-   "id": "ae0daf70-c68c-4f94-b2dd-14f7aee26057",
-   "url": "https://contentrewards.com/c/campaigns/ae0daf70-c68c-4f94-b2dd-14f7aee26057",
-   "name": "Chicken Wrap ENT | Movie Clipping Campaign",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00 per 1,000 views",
-   "platforms": "Instagram, YouTube, TikTok",
-   "budget": 3800.0,
-   "left": 278.63,
-   "left_pct": 7,
-   "launched": "Dec 25, 2026",
-   "category": "Movies \\& TV, Entertainment",
-   "payouts": [
-    "Instagram: $1.00 per 1,000 views; min payout $2.00; max payout $250.00",
-    "YouTube: $1.00 per 1,000 views; min payout $2.00; max payout $250.00",
-    "TikTok: $1.00 per 1,000 views; min payout $2.00; max payout $250.00"
-   ],
-   "brief": null
-  },
-  {
-   "id": "214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
-   "url": "https://contentrewards.com/c/campaigns/214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
-   "name": "NBA FRANCE",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 10000.0,
-   "left": 2060.63,
-   "left_pct": 21,
-   "launched": "Nov 24, 2026",
-   "category": "Sports",
-   "payouts": [
-    "TikTok: $1.00 per 1,000 views; min payout $2.00; max payout $100.00",
-    "Instagram: $1.00 per 1,000 views; min payout $2.00; max payout $100.00",
-    "YouTube: $1.00 per 1,000 views; min payout $2.00; max payout $100.00"
-   ],
-   "brief": "ClipHaus NBA FRANCE Clip the biggest NBA moments from Prime Video! 🔥 Dunks, buzzer-beaters, clutch plays, French NBA stars, and exclusive interviews. 🎬 Use the provided NBA highlights to create engaging edits for French basketball fans. 🇫🇷 50%+ French audience required"
   },
   {
    "id": "e7d41210-0f7e-4385-87e7-f708d73f6720",
@@ -1849,23 +1852,24 @@
    "brief": "(Parasocial with) Don Benitez Clip Don's Raids (Twitch Raids but on YT) Make content out of the raids Don Benitez does. Check the link for a list of raided people's VODs. The VODs in the list are each accompanied by a timestamp for when the raid actually occurs. You can also just clip anything you want from DB's streams, but the raids are a goldmine, so I suggest them."
   },
   {
-   "id": "16372325-26c7-4171-876b-d345899673f1",
-   "url": "https://contentrewards.com/c/campaigns/16372325-26c7-4171-876b-d345899673f1",
-   "name": "16MB Games - Terra Campaign",
+   "id": "778eff52-25a2-4ff2-a8d1-bb396ab645c9",
+   "url": "https://contentrewards.com/c/campaigns/778eff52-25a2-4ff2-a8d1-bb396ab645c9",
+   "name": "Santa Cruz Medicinals Clipping",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
    "rate": "$1.00 per 1,000 views",
-   "platforms": "Instagram, YouTube",
-   "budget": 1000.0,
-   "left": 717.11,
-   "left_pct": 72,
+   "platforms": "TikTok, Instagram, YouTube",
+   "budget": 13888.0,
+   "left": 8132.79,
+   "left_pct": 59,
    "launched": "Dec 24, 2026",
-   "category": "Gaming",
+   "category": "Lifestyle",
    "payouts": [
-    "Instagram: $1.00 per 1,000 views; min payout $3.00; max payout $75.00",
-    "YouTube: $1.00 per 1,000 views; min payout $3.00; max payout $75.00"
+    "TikTok: $1.00 per 1,000 views; min payout $5.00; max payout $200.00",
+    "Instagram: $1.00 per 1,000 views; min payout $5.00; max payout $200.00",
+    "YouTube: $1.00 per 1,000 views; min payout $5.00; max payout $200.00"
    ],
-   "brief": "16MB Games 16MB Games - Terra Campaign Start with a tiny needle and destroy an entire city! Upgrade your tools, unlock explosives and deploy demolition machines in Demolition Earth. Create engaging gameplay clips and show the world this incredible free browser game. No downloads required. Play now at 16MBgames.com!"
+   "brief": "VitaClips Santa Cruz Medicinals Clipping This campaign is for creating viral clips from Santa Cruz Medicinals recent long form content. See the Clipper Brief & Rules Document for Full Details."
   },
   {
    "id": "601a9528-46cf-43b2-b181-3260a7abcb12",
@@ -1876,8 +1880,8 @@
    "rate": "$0.50–$1.00 per 1,000 views; varies by platform",
    "platforms": "TikTok, Instagram",
    "budget": 6000.0,
-   "left": 1526.61,
-   "left_pct": 25,
+   "left": 1372.69,
+   "left_pct": 23,
    "launched": "Nov 24, 2026",
    "category": "Finance",
    "payouts": [
@@ -1895,8 +1899,8 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 5000.0,
-   "left": 688.15,
-   "left_pct": 14,
+   "left": 424.41,
+   "left_pct": 8,
    "launched": "Nov 13, 2026",
    "category": "Entertainment",
    "payouts": [
@@ -1914,8 +1918,8 @@
    "rate": "$1.00–$1.50 per 1,000 views; varies by platform",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 3400.0,
-   "left": 550.6,
-   "left_pct": 16,
+   "left": 475.65,
+   "left_pct": 14,
    "launched": "Nov 10, 2026",
    "category": "Coach \\& Mentor, Personal Brand",
    "payouts": [
@@ -1926,27 +1930,48 @@
    "brief": "Clipperazzi Todd V This is a Long term Campaign. The objective of this campaign is to look for Clippers who are willing to work on a Private retainer. To be selected, you must post consistently on this entire campaign on all platforms."
   },
   {
-   "id": "0a324da0-1e7f-4a4f-97ec-345d97e3bd5e",
-   "url": "https://contentrewards.com/c/campaigns/0a324da0-1e7f-4a4f-97ec-345d97e3bd5e",
-   "name": "LOCK IN - SLIDESHOWS",
+   "id": "f912d8c8-5fed-4ef2-8b36-74714f93fc56",
+   "url": "https://contentrewards.com/c/campaigns/f912d8c8-5fed-4ef2-8b36-74714f93fc56",
+   "name": "Kit Barrus",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
-   "rate": "$1.50 per 1,000 views",
-   "platforms": "TikTok",
-   "budget": 1500.0,
-   "left": 610.9,
-   "left_pct": 41,
-   "launched": "Dec 5, 2026",
-   "category": "Lifestyle",
+   "rate": "$2.00 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube, Facebook, X",
+   "budget": 5000.0,
+   "left": 4843.01,
+   "left_pct": 97,
+   "launched": "Dec 31, 2026",
+   "category": "Personal Brand",
    "payouts": [
-    "TikTok: $1.50 per 1,000 views; min payout $3.00; max payout $500.00"
+    "TikTok: $2.00 per 1,000 views; min payout $5.00; max payout $200.00",
+    "Instagram: $2.00 per 1,000 views; min payout $5.00; max payout $200.00",
+    "YouTube: $2.00 per 1,000 views; min payout $5.00; max payout $200.00",
+    "X: $2.00 per 1,000 views; min payout $5.00; max payout $200.00"
    ],
-   "brief": "curated LOCK IN - SLIDESHOWS Read Guidelines"
+   "brief": "Beefcake Creates LLC Kit Barrus Create viral edits of Kit Barrus (@kitthebeefcake)! We're looking for cinematic fan edits, funny moments, bold opinions, and fitness edits that showcase her looks, intelligence, humor, and confidence. Be creative, tag @kitthebeefcake, and keep content platform-safe Use any of her media appearances"
   },
   {
-   "id": "4655df9a-bcfc-475e-84ef-d7b864c0e123",
-   "url": "https://contentrewards.com/c/campaigns/4655df9a-bcfc-475e-84ef-d7b864c0e123",
-   "name": "Clip BLACKLINED: What's Publicly Listed",
+   "id": "a1f55697-e8ba-47fa-9008-156f18da6133",
+   "url": "https://contentrewards.com/c/campaigns/a1f55697-e8ba-47fa-9008-156f18da6133",
+   "name": "Milevskate reach",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$2.00 per 1,000 views",
+   "platforms": "Instagram",
+   "budget": 2000.0,
+   "left": 2000.0,
+   "left_pct": 100,
+   "launched": "Dec 30, 2026",
+   "category": "Lifestyle",
+   "payouts": [
+    "Instagram: $2.00 per 1,000 views; min payout $5.00; max payout $200.00"
+   ],
+   "brief": "Milevskate Milevskate reach We're boosting the reach of instagram account @milevskate. Luxury lifestyle, fashion, personal brand."
+  },
+  {
+   "id": "6cfd4f1b-1e0d-46e2-a21c-823117a00531",
+   "url": "https://contentrewards.com/c/campaigns/6cfd4f1b-1e0d-46e2-a21c-823117a00531",
+   "name": "Ninth Key - One More Time Sound Campaign",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
    "rate": "$2.00 per 1,000 views",
@@ -1955,53 +1980,13 @@
    "left": 1000.0,
    "left_pct": 100,
    "launched": "Dec 30, 2026",
-   "category": "Business",
+   "category": "Music",
    "payouts": [
-    "TikTok: $2.00 per 1,000 views; min payout $3.00; max payout $250.00",
-    "Instagram: $2.00 per 1,000 views; min payout $3.00; max payout $250.00",
-    "YouTube: $2.00 per 1,000 views; min payout $3.00; max payout $250.00"
+    "TikTok: $2.00 per 1,000 views; min payout $2.00; max payout $200.00",
+    "Instagram: $2.00 per 1,000 views; min payout $2.00; max payout $200.00",
+    "YouTube: $2.00 per 1,000 views; min payout $2.00; max payout $200.00"
    ],
-   "brief": "BLACKLINED Clip BLACKLINED: What's Publicly Listed Clip BLACKLINED creator videos into short clips about what people-search sites publicly list: address, phone, relatives. Footage included. $2 per 1,000 views, up to $250 per clip. Hook in the first 2 seconds. Put blacklined.co in your caption. Be super creative with your edits."
-  },
-  {
-   "id": "230e92bc-24f8-453e-a0e5-14d8cabbe2bb",
-   "url": "https://contentrewards.com/c/campaigns/230e92bc-24f8-453e-a0e5-14d8cabbe2bb",
-   "name": "Turn Tattoo apprentice stories into short clips.",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$2.50 per 1,000 views",
-   "platforms": "Instagram, TikTok, Facebook, YouTube",
-   "budget": 1000.0,
-   "left": 1000.0,
-   "left_pct": 100,
-   "launched": "Dec 30, 2026",
-   "category": "Education",
-   "payouts": [
-    "Instagram: $2.50 per 1,000 views; min payout $1.00; max payout $100.00",
-    "TikTok: $2.50 per 1,000 views; min payout $1.00; max payout $100.00",
-    "YouTube: $2.50 per 1,000 views; min payout $1.00; max payout $100.00"
-   ],
-   "brief": "Ink Different Tattoos Turn Tattoo apprentice stories into short clips. Cut vertical clips from our Tattoo Apprentice and mentor interviews. These are real Tattoo apprentices who talk about their journey on finding a good apprenticeship and becoming a Tattoo Artist at Ink Different. US views only."
-  },
-  {
-   "id": "5bb28eb0-96bd-4944-a97e-86602bada394",
-   "url": "https://contentrewards.com/c/campaigns/5bb28eb0-96bd-4944-a97e-86602bada394",
-   "name": "GoKiwi: let your AI agent run your social media",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$3.50 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 1000.0,
-   "left": 975.97,
-   "left_pct": 98,
-   "launched": "Dec 28, 2026",
-   "category": "AI Agents, Artificial Intelligence, Technology",
-   "payouts": [
-    "TikTok: $3.50 per 1,000 views; min payout $4.00; max payout $150.00",
-    "Instagram: $3.50 per 1,000 views; min payout $4.00; max payout $150.00",
-    "YouTube: $3.50 per 1,000 views; min payout $4.00; max payout $150.00"
-   ],
-   "brief": "GoKiwi GoKiwi: let your AI agent run your social media GoKiwi turns the AI agent you already use into your social media manager. Ask once, approve, and your posts go out on six networks. It answers comments and messages, even at 2 AM, and sends your link to people who comment. Then it shows what worked. No new AI to learn: just use your usual chat."
+   "brief": "Ninth Key Ninth Key - One More Time Sound Campaign Create emotionally driven edits for NINTH KEY’s “One More Time,” a desperate plea to be saved again. We welcome cinematic storytelling, anime, gaming, nostalgia and music-synced transitions. Use the official sound, Creator Kit and authorized visuals. Creative freedom encouraged."
   },
   {
    "id": "8cc23999-2d01-4003-b44d-3ccbdcfb989e",
@@ -2012,8 +1997,8 @@
    "rate": "$2.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 1000.0,
-   "left": 215.72,
-   "left_pct": 22,
+   "left": 335.6,
+   "left_pct": 34,
    "launched": "Nov 26, 2026",
    "category": "iOS App, Apps, Technology",
    "payouts": [
@@ -2021,7 +2006,7 @@
     "Instagram: $2.00 per 1,000 views; min payout $3.00; max payout $800.00",
     "YouTube: $2.00 per 1,000 views; min payout $3.00; max payout $800.00"
    ],
-   "brief": null
+   "brief": "Sparkle Photo Editor Sparkle: the G7X look + AI Retake in one tap Sparkle offers camera filters, AI Retakes, and vintage photo restore. Post short videos showing off features (Retake recommended). For free Premium, send your Sparkle account email by Instagram DM to @sparkle.app or email Support@looksmaxify.me."
   },
   {
    "id": "6e8cb2c6-7724-44a4-83da-66697acb20af",
@@ -2032,7 +2017,7 @@
    "rate": "$1.50–$3.00 per 1,000 views; varies by platform",
    "platforms": "YouTube, Instagram, TikTok, X",
    "budget": 18000.0,
-   "left": 3736.68,
+   "left": 3736.32,
    "left_pct": 21,
    "launched": "May 19, 2026",
    "category": null,
@@ -2053,7 +2038,7 @@
    "rate": "$2.50 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 10100.77,
-   "left": 4223.83,
+   "left": 4221.96,
    "left_pct": 42,
    "launched": "Oct 28, 2026",
    "category": "Gaming",
@@ -2092,8 +2077,8 @@
    "rate": "$4.00 per 1,000 views",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 10000.0,
-   "left": 6295.0,
-   "left_pct": 63,
+   "left": 6232.75,
+   "left_pct": 62,
    "launched": "Nov 6, 2026",
    "category": "Technology",
    "payouts": [
@@ -2104,27 +2089,6 @@
    "brief": "Content Rewards x WayinVideo Content Rewards x WayinVideo UGC Create UGC videos featuring both Content Rewards and WayinVideo and get paid for your views."
   },
   {
-   "id": "2bd47926-f513-4cf1-8222-e9921749a18b",
-   "url": "https://contentrewards.com/c/campaigns/2bd47926-f513-4cf1-8222-e9921749a18b",
-   "name": "HINT: Can You Guess the Card?",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$5.00 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube, X, Facebook",
-   "budget": 1000.0,
-   "left": 114.86,
-   "left_pct": 11,
-   "launched": "Dec 9, 2026",
-   "category": "Mobile Gaming, Gaming",
-   "payouts": [
-    "TikTok: $5.00 per 1,000 views; min payout $20.00; max payout $200.00",
-    "Instagram: $5.00 per 1,000 views; min payout $20.00; max payout $200.00",
-    "YouTube: $5.00 per 1,000 views; min payout $20.00; max payout $200.00",
-    "X: $5.00 per 1,000 views; min payout $20.00; max payout $200.00"
-   ],
-   "brief": null
-  },
-  {
    "id": "0ac1cf8c-9b76-4ae4-843a-bc81b4797440",
    "url": "https://contentrewards.com/c/campaigns/0ac1cf8c-9b76-4ae4-843a-bc81b4797440",
    "name": "Listable Slideshows",
@@ -2133,8 +2097,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok",
    "budget": 20000.0,
-   "left": 15099.51,
-   "left_pct": 75,
+   "left": 14802.86,
+   "left_pct": 74,
    "launched": "Nov 24, 2026",
    "category": "Lifestyle",
    "payouts": [
@@ -2151,8 +2115,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok",
    "budget": 15000.0,
-   "left": 6644.96,
-   "left_pct": 44,
+   "left": 5962.81,
+   "left_pct": 40,
    "launched": "Oct 20, 2026",
    "category": "Language Learning, Education",
    "payouts": [
@@ -2169,8 +2133,8 @@
    "rate": "$1.25 per 1,000 views",
    "platforms": "TikTok",
    "budget": 6000.0,
-   "left": 2742.04,
-   "left_pct": 46,
+   "left": 2729.73,
+   "left_pct": 45,
    "launched": "Sep 3, 2026",
    "category": "Trading, Finance",
    "payouts": [
@@ -2187,7 +2151,7 @@
    "rate": "$1.20 per 1,000 views",
    "platforms": "Instagram, TikTok, YouTube, X",
    "budget": 4190.0,
-   "left": 1205.22,
+   "left": 1204.34,
    "left_pct": 29,
    "launched": "Feb 6, 2026",
    "category": null,
@@ -2208,8 +2172,8 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "YouTube, TikTok, Instagram",
    "budget": 3000.0,
-   "left": 380.29,
-   "left_pct": 13,
+   "left": 364.14,
+   "left_pct": 12,
    "launched": "Aug 23, 2026",
    "category": null,
    "payouts": [
@@ -2266,8 +2230,8 @@
    "rate": "Up to $2.00 per 1,000 views; varies by audience country",
    "platforms": "TikTok, Instagram",
    "budget": 2000.0,
-   "left": 574.81,
-   "left_pct": 29,
+   "left": 495.45,
+   "left_pct": 25,
    "launched": "Nov 20, 2026",
    "category": "Technology",
    "payouts": [
@@ -2275,27 +2239,6 @@
     "Instagram: rate varies by audience country; min payout $2.00; max payout $100.00"
    ],
    "brief": "Larp Labs LarpLabs | Record your phone, get paid Record your phone while you use LARP apps (bank, car, Roblox), add a song from our list, write Larp Labs on the video, post it on TikTok or Reels and submit the link. 12 to 20 seconds. Per 1K eligible views: $2 US, CA, UK, AU. $1 Switzerland, Spain, Netherlands. $0.25 elsewhere."
-  },
-  {
-   "id": "4e1d0f2e-5f82-4f88-8358-49d9b7950066",
-   "url": "https://contentrewards.com/c/campaigns/4e1d0f2e-5f82-4f88-8358-49d9b7950066",
-   "name": "dash emzed - another hit | Audio Only Campaign",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$1.00 per 1,000 views",
-   "platforms": "Instagram, YouTube, TikTok, X",
-   "budget": 1940.5,
-   "left": 122.03,
-   "left_pct": 6,
-   "launched": "Mar 16, 2026",
-   "category": "Music",
-   "payouts": [
-    "Instagram: $1.00 per 1,000 views; min payout $3.50; max payout $100.00",
-    "YouTube: $1.00 per 1,000 views; min payout $3.50; max payout $100.00",
-    "TikTok: $1.00 per 1,000 views; min payout $3.50; max payout $100.00",
-    "X: $1.00 per 1,000 views; min payout $30.00; max payout $30.00"
-   ],
-   "brief": null
   },
   {
    "id": "6beafb1b-9cb4-4b4c-9026-dca1bc878165",
@@ -2306,7 +2249,7 @@
    "rate": "$0.25 per 1,000 views",
    "platforms": "Instagram, TikTok",
    "budget": 1950.0,
-   "left": 585.79,
+   "left": 585.34,
    "left_pct": 30,
    "launched": "Aug 24, 2026",
    "category": null,
@@ -2325,34 +2268,14 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok",
    "budget": 1000.0,
-   "left": 433.23,
-   "left_pct": 43,
+   "left": 421.89,
+   "left_pct": 42,
    "launched": "Nov 17, 2026",
    "category": "Apps, Technology",
    "payouts": [
     "TikTok: $1.00 per 1,000 views; min payout $1.00; max payout $200.00"
    ],
    "brief": "pacewell Pacewell: Women's Running App Slideshows Ready-made TikTok slideshows for Pacewell, a women's running & wellness app. Zero filming or editing — grab slideshows & captions at https://pacewell-slideshows.clipping-bot.workers.dev/. Earn $1/1K eligible views (up to $200/post). Requires 40%+ US/UK/CA/AU/NZ & 60%+ female viewers."
-  },
-  {
-   "id": "91425ed7-9f78-4c5e-a215-43f30a051095",
-   "url": "https://contentrewards.com/c/campaigns/91425ed7-9f78-4c5e-a215-43f30a051095",
-   "name": "Make Roblox games with AI (RoCode clips)",
-   "status": "Accepting clips",
-   "model": "Pay per 1,000 views",
-   "rate": "$0.70 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube",
-   "budget": 1000.0,
-   "left": 102.33,
-   "left_pct": 10,
-   "launched": "Nov 5, 2026",
-   "category": "Roblox, Gaming",
-   "payouts": [
-    "TikTok: $0.70 per 1,000 views; min payout $1.00; max payout $70.00",
-    "Instagram: $0.70 per 1,000 views; min payout $1.00; max payout $70.00",
-    "YouTube: $0.70 per 1,000 views; min payout $1.00; max payout $70.00"
-   ],
-   "brief": null
   },
   {
    "id": "a648ffa2-3a22-464d-b01f-e40911a52053",
@@ -2401,7 +2324,7 @@
    "rate": "$0.20 per 1,000 views",
    "platforms": "Instagram, TikTok, YouTube, X",
    "budget": 45000.0,
-   "left": 606.51,
+   "left": 587.2,
    "left_pct": 1,
    "launched": "Oct 14, 2026",
    "category": "Entertainment",
@@ -2422,15 +2345,15 @@
    "rate": "$1.00 per 1,000 views",
    "platforms": "TikTok, Instagram",
    "budget": 1000.0,
-   "left": 304.94,
-   "left_pct": 30,
+   "left": 283.52,
+   "left_pct": 28,
    "launched": "Dec 11, 2026",
    "category": "Music",
    "payouts": [
     "TikTok: $1.00 per 1,000 views; min payout $1.00; max payout $100.00",
     "Instagram: $1.00 per 1,000 views; min payout $1.00; max payout $100.00"
    ],
-   "brief": "OFFSCRIPT JUSTE – Live @ M1 (Lithuania) | Music campaign 🎤 Justė is a Lithuanian-born DJ and producer signed to Spinnin' Records. Clip her live M1 performance with the pre-release sound. 🎯 GOAL: Make Lithuania proud. Viewers should think: \"She's one of ours🇱🇹\""
+   "brief": null
   },
   {
    "id": "660c0c2b-d5f6-40c2-85be-36ec4b5727e5",
@@ -2441,8 +2364,8 @@
    "rate": "$2.00 per approved post",
    "platforms": "TikTok, Instagram, YouTube",
    "budget": 2000.0,
-   "left": 1496.72,
-   "left_pct": 75,
+   "left": 1488.08,
+   "left_pct": 74,
    "launched": "Nov 23, 2026",
    "category": "Trading, Finance",
    "payouts": [
@@ -2453,24 +2376,84 @@
    "brief": "Acrune Ult Ult is a trading app for first-time traders, with crypto, stocks, gold and more from $10. Post faceless slideshows or clips on TikTok, Instagram or YouTube Shorts. End with ULTNOW (Philippines) or GETULT (US). Use the matching bio link. At least 40% of viewers must be in the US or Philippines."
   },
   {
-   "id": "bb39ba28-5dcd-4650-93a8-312572628a33",
-   "url": "https://contentrewards.com/c/campaigns/bb39ba28-5dcd-4650-93a8-312572628a33",
-   "name": "Nebula x Messager (FR)",
+   "id": "a32acf67-1f5b-4380-ba5e-2e5537c3d42a",
+   "url": "https://contentrewards.com/c/campaigns/a32acf67-1f5b-4380-ba5e-2e5537c3d42a",
+   "name": "Wahda | UGC & Viral Clipping Campaign",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.50 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube, X, Facebook",
+   "budget": 1000.0,
+   "left": 1000.0,
+   "left_pct": 100,
+   "launched": "Dec 31, 2026",
+   "category": "Faith \\& Spirituality",
+   "payouts": [
+    "TikTok: $1.50 per 1,000 views; min payout $5.00; max payout $250.00",
+    "Instagram: $1.50 per 1,000 views; min payout $5.00; max payout $250.00",
+    "YouTube: $1.50 per 1,000 views; min payout $5.00; max payout $250.00",
+    "X: $1.50 per 1,000 views; min payout $5.00; max payout $250.00"
+   ],
+   "brief": "Wahda Wahda | UGC & Viral Clipping Campaign Get paid to make Wahda go viral! Create original UGC, film reactions, showcase app features or clip our podcasts and founder interviews. We're looking for creative content that sparks conversation and gets Muslims worldwide downloading Wahda, the digital home for the Ummah."
+  },
+  {
+   "id": "e71f0598-b7b6-456f-94e0-3910f5a67558",
+   "url": "https://contentrewards.com/c/campaigns/e71f0598-b7b6-456f-94e0-3910f5a67558",
+   "name": "Foorsight UGC for robotics, AV and auto engineers",
+   "status": "Accepting clips",
+   "model": "Pay per post",
+   "rate": "$10.00 per approved post",
+   "platforms": "TikTok, Instagram, YouTube, X, Facebook",
+   "budget": 1000.0,
+   "left": 1000.0,
+   "left_pct": 100,
+   "launched": "Dec 31, 2026",
+   "category": "SaaS, Technology",
+   "payouts": [
+    "TikTok: $10.00 per approved post",
+    "Instagram: $10.00 per approved post",
+    "YouTube: $10.00 per approved post",
+    "X: $10.00 per approved post"
+   ],
+   "brief": "Foorsight Foorsight UGC for robotics, AV and auto engineers Foorsight is compliance automation for physical products: it collects evidence from your engineering tools, keeps source links, and keeps reports current. We want 30 to 45 second videos from engineers in robotics, autonomous vehicles and automotive. CTA: create an account at foorsight.com."
+  },
+  {
+   "id": "63c86be3-49e3-4394-846d-c5e2f292d3b3",
+   "url": "https://contentrewards.com/c/campaigns/63c86be3-49e3-4394-846d-c5e2f292d3b3",
+   "name": "Ashton K. Marshall | Wild True Internet Stories",
    "status": "Accepting clips",
    "model": "Pay per 1,000 views",
    "rate": "$1.00 per 1,000 views",
-   "platforms": "TikTok, Instagram, YouTube",
+   "platforms": "YouTube",
    "budget": 1000.0,
-   "left": 990.75,
-   "left_pct": 99,
-   "launched": "Dec 30, 2026",
-   "category": "Music",
+   "left": 1000.0,
+   "left_pct": 100,
+   "launched": "Dec 31, 2026",
+   "category": "Documentary, Entertainment, Movies \\& TV",
    "payouts": [
-    "TikTok: $1.00 per 1,000 views; min payout $0.20; max payout $260.00",
-    "Instagram: $1.00 per 1,000 views; min payout $0.20; max payout $260.00",
-    "YouTube: $1.00 per 1,000 views; min payout $0.20; max payout $260.00"
+    "YouTube: $1.00 per 1,000 views; min payout $5.00; max payout $100.00"
    ],
-   "brief": "Messager Clipping Nebula x Messager (FR) La campagne de clipping sur l'artiste FR Nebula poussée par Messager. Fais des clips sur sa musique (edit aura, foot, etc) et sois payé aux 1000 vues (en respectant les règles bien sûr)."
+   "brief": "Ashton K. Marshall Ashton K. Marshall | Wild True Internet Stories Clip the craziest moments from true internet crime and privacy stories on the Ashton K. Marshall YouTube channel. Open with the wildest line, cut right before the reveal, and send viewers to the full video. $1 per 1,000 views on YouTube Shorts."
+  },
+  {
+   "id": "90a254f2-0bb4-4ef0-9fab-0f75628f4433",
+   "url": "https://contentrewards.com/c/campaigns/90a254f2-0bb4-4ef0-9fab-0f75628f4433",
+   "name": "Rods App Clipping",
+   "status": "Accepting clips",
+   "model": "Pay per 1,000 views",
+   "rate": "$1.00 per 1,000 views",
+   "platforms": "TikTok, Instagram, YouTube, Facebook",
+   "budget": 3000.0,
+   "left": 3000.0,
+   "left_pct": 100,
+   "launched": "Dec 31, 2026",
+   "category": "Automotive, Lifestyle",
+   "payouts": [
+    "TikTok: $1.00 per 1,000 views; min payout $1.00; max payout $400.00",
+    "Instagram: $1.00 per 1,000 views; min payout $1.00; max payout $400.00",
+    "YouTube: $1.00 per 1,000 views; min payout $1.00; max payout $400.00"
+   ],
+   "brief": "Rods Rods App Clipping Make short videos for Rods, the app that calls every corner before you reach it. We give you the clips, hook ideas and examples. You edit and post. $1 per 1,000 views. Up to $400 per video, per platform. No followers needed. Free to join. Fast support."
   }
  ]
 }
